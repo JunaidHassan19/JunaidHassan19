@@ -15,7 +15,7 @@
   <a href="https://github.com/JunaidHassan19"><strong>MediConnect Admin ↗</strong></a>
 </p>
 
-<img src="./assets/id-dashboard.svg?v=6" width="100%" alt="Junaid's developer ID and engineering snapshot dated December 31, 2026: two active GSoC organizations, twelve listed technologies, three featured works, and 90/10 Dev to DSA sprint focus." />
+<img src="./assets/id-dashboard.svg?v=7" width="100%" alt="Junaid's developer ID and engineering snapshot dated December 31, 2026: two active GSoC organizations, twelve listed technologies, three featured works, and 90/10 Dev to DSA sprint focus." />
 
 <img src="./assets/connect.svg?v=2" width="100%" alt="Connect with Junaid Hassan on GitHub or LinkedIn." />
 
