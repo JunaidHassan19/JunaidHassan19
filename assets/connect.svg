@@ -235,7 +235,7 @@
     <path d="M21,22.2 L27,26.8 L33,22.2" fill="none" stroke="#F43F5E" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
     <circle class="c-dot" style="animation-delay: 1.10s" cx="190" cy="20" r="3" fill="#F43F5E"/>
     <text x="16" y="57" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="800" fill="#F8FAFC">Email</text>
-    <text x="16" y="74" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#94A3B8">your.email@gmail.com</text>
+    <text x="16" y="74" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.2" fill="#94A3B8">junaidhassan.me@gmail.com</text>
     <rect class="c-bar" style="animation-delay: 1.10s" x="14" y="83" width="46" height="2.2" rx="1.1" fill="#F43F5E"/>
   </g>
   <g transform="translate(716, 278)">

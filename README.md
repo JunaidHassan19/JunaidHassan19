@@ -22,7 +22,7 @@
 <p align="center">
   <a href="https://github.com/JunaidHassan19">GitHub</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/junaidhassan19/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:your.email@gmail.com">Email</a> &nbsp;·&nbsp;
+  <a href="mailto:junaidhassan.me@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/JunaidHassan19?tab=repositories">Repositories</a>
 </p>
 
