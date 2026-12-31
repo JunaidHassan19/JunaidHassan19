@@ -17,7 +17,7 @@
 
 <img src="./assets/id-dashboard.svg?v=7" width="100%" alt="Junaid's developer ID and engineering snapshot dated December 31, 2026: two active GSoC organizations, twelve listed technologies, three featured works, and 90/10 Dev to DSA sprint focus." />
 
-<img src="./assets/connect.svg?v=2" width="100%" alt="Connect with Junaid Hassan on GitHub or LinkedIn." />
+<img src="./assets/connect.svg?v=8" width="100%" alt="Connect with Junaid Hassan on GitHub or LinkedIn." />
 
 <p align="center">
   <a href="https://github.com/JunaidHassan19">GitHub</a> &nbsp;·&nbsp;
