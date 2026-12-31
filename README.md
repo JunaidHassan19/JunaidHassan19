@@ -7,7 +7,7 @@
 
 <img src="./assets/stack.svg?v=4" width="100%" alt="Technology stack including JavaScript, TypeScript, Node.js, Express.js, C++, Java, HTML5, CSS3, Tailwind CSS, Bootstrap, Git and GitHub, and Storybook." />
 
-<img src="./assets/projects.svg?v=2" width="100%" alt="Three featured works: Rocket.Chat EmbeddedChat PR #1577, Accord Project Template Engine PR #335, and MediConnect Admin." />
+<img src="./assets/projects.svg?v=11" width="100%" alt="Three featured works: Rocket.Chat EmbeddedChat PR #1577, Accord Project Template Engine PR #335, and MediConnect Admin." />
 
 <p align="center">
   <a href="https://github.com/RocketChat/EmbeddedChat/pull/1577"><strong>Rocket.Chat PR #1577 ↗</strong></a> &nbsp;·&nbsp;

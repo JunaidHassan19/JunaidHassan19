@@ -1,115 +1,327 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="960" height="285" role="img" aria-label="Three featured works: Rocket.Chat EmbeddedChat PR #1577, Accord Project Template Engine PR #335, and MediConnect Admin.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Featured work and open source by Junaid Hassan: Rocket.Chat EmbeddedChat PR #1577, Accord Project template-engine PR #335, and MediConnect Admin at ClinchEdge Solutions.">
   <defs>
-    <linearGradient id="bgProj" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="bgP" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="55%" stop-color="#080F1E"/>
+      <stop offset="100%" stop-color="#070B14"/>
     </linearGradient>
-    <linearGradient id="projTile" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131C31"/>
-      <stop offset="100%" stop-color="#0E1525"/>
+    <radialGradient id="pGlowBlue" cx="18%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#060A13" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pGlowRed" cx="88%" cy="14%" r="46%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.15"/>
+      <stop offset="100%" stop-color="#060A13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pOuterBorder" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#5C1D35"/>
     </linearGradient>
-    <linearGradient id="shimmerWhite" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="pCardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0E172A"/>
+      <stop offset="100%" stop-color="#09101E"/>
+    </linearGradient>
+    <linearGradient id="pMockBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#070D19"/>
+      <stop offset="100%" stop-color="#0B1528"/>
+    </linearGradient>
+    <linearGradient id="pShimmer" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.8"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.9"/>
       <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0"/>
     </linearGradient>
-    <clipPath id="p1Clip"><rect x="0" y="0" width="284" height="204" rx="14"/></clipPath>
-    <clipPath id="p2Clip"><rect x="0" y="0" width="284" height="204" rx="14"/></clipPath>
-    <clipPath id="p3Clip"><rect x="0" y="0" width="284" height="204" rx="14"/></clipPath>
+    <linearGradient id="pBeamGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="scanLineGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="pDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#1E293B" opacity="0.65"/>
+    </pattern>
+
+    <clipPath id="pOuterClip"><rect x="1" y="1" width="958" height="518" rx="18"/></clipPath>
+    <clipPath id="c1Clip"><rect x="0" y="0" width="284" height="328" rx="14"/></clipPath>
+    <clipPath id="c2Clip"><rect x="0" y="0" width="284" height="328" rx="14"/></clipPath>
+    <clipPath id="c3Clip"><rect x="0" y="0" width="284" height="328" rx="14"/></clipPath>
+    <clipPath id="mock2Clip"><rect x="16" y="52" width="252" height="114" rx="10"/></clipPath>
   </defs>
 
   <style><![CDATA[
-    .top-shine { animation: topSweep 3.6s ease-in-out infinite; }
-    .s2 { animation-delay: 1.2s; }
-    .s3 { animation-delay: 2.4s; }
-    .status-dot { animation: statusPulse 2s ease-in-out infinite; }
-    .p-border { animation: projGlow 6s ease-in-out infinite; }
-    .pb2 { animation-delay: 2s; }
-    .pb3 { animation-delay: 4s; }
+    .slash-1 { animation: slashGlow 2.4s ease-in-out infinite 0s; }
+    .slash-2 { animation: slashGlow 2.4s ease-in-out infinite 0.35s; }
+    .slash-3 { animation: slashGlow 2.4s ease-in-out infinite 0.7s; }
+    .beam-run { animation: beamSlide 4.4s ease-in-out infinite; }
 
-    @keyframes topSweep {
+    .card-float-1 { animation: cardBob 5.4s ease-in-out infinite 0s; }
+    .card-float-2 { animation: cardBob 5.4s ease-in-out infinite 1.8s; }
+    .card-float-3 { animation: cardBob 5.4s ease-in-out infinite 3.6s; }
+    .b-glow-1 { animation: borderRed 6s ease-in-out infinite 0s; }
+    .b-glow-2 { animation: borderBlue 6s ease-in-out infinite 2s; }
+    .b-glow-3 { animation: borderIndigo 6s ease-in-out infinite 4s; }
+    .top-gleam-1 { animation: gleamSweep 3.8s ease-in-out infinite 0s; }
+    .top-gleam-2 { animation: gleamSweep 3.8s ease-in-out infinite 1.25s; }
+    .top-gleam-3 { animation: gleamSweep 3.8s ease-in-out infinite 2.5s; }
+    .status-dot { animation: dotPulse 2s ease-in-out infinite; }
+
+    .msg-1 { animation: msgFade 4.8s ease-in-out infinite 0s; }
+    .msg-2 { animation: msgFade 4.8s ease-in-out infinite 0.6s; }
+    .t-dot-1 { animation: typeBounce 1.2s ease-in-out infinite 0s; }
+    .t-dot-2 { animation: typeBounce 1.2s ease-in-out infinite 0.2s; }
+    .t-dot-3 { animation: typeBounce 1.2s ease-in-out infinite 0.4s; }
+
+    .diff-scan { animation: scanDown 3.8s linear infinite; }
+    .diff-cur { animation: curBlink 1s steps(1, end) infinite; }
+    .ci-pill { animation: ciGlow 2.6s ease-in-out infinite; }
+
+    .chart-bar { transform-box: fill-box; transform-origin: bottom center; animation: barPulse 2.4s ease-in-out infinite; }
+    .cb1 { animation-delay: 0s; }
+    .cb2 { animation-delay: 0.3s; }
+    .cb3 { animation-delay: 0.6s; }
+    .cb4 { animation-delay: 0.9s; }
+    .cb5 { animation-delay: 1.2s; }
+    .cb6 { animation-delay: 1.5s; }
+
+    @keyframes slashGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+    @keyframes beamSlide { 0% { transform: translateX(-240px); } 100% { transform: translateX(980px); } }
+    @keyframes cardBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes borderRed { 0%, 30%, 100% { stroke: #1D2B45; } 15% { stroke: #F43F5E; } }
+    @keyframes borderBlue { 0%, 30%, 100% { stroke: #1D2B45; } 15% { stroke: #38BDF8; } }
+    @keyframes borderIndigo { 0%, 30%, 100% { stroke: #1D2B45; } 15% { stroke: #818CF8; } }
+    @keyframes gleamSweep {
       0% { transform: translateX(-110px); opacity: 0; }
       20% { opacity: 1; }
       80% { opacity: 1; }
-      100% { transform: translateX(300px); opacity: 0; }
+      100% { transform: translateX(310px); opacity: 0; }
     }
-    @keyframes statusPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
-    @keyframes projGlow { 0%, 100% { stroke: #1E293B; } 50% { stroke: #38BDF8; } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+    @keyframes msgFade { 0%, 100% { opacity: 0.78; } 50% { opacity: 1; } }
+    @keyframes typeBounce { 0%, 100% { transform: translateY(0px); opacity: 0.4; } 50% { transform: translateY(-3px); opacity: 1; } }
+    @keyframes scanDown { 0% { transform: translateY(-32px); } 100% { transform: translateY(122px); } }
+    @keyframes curBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes ciGlow { 0%, 100% { stroke: #166534; } 50% { stroke: #34D399; } }
+    @keyframes barPulse { 0%, 100% { transform: scaleY(0.68); opacity: 0.75; } 50% { transform: scaleY(1.06); opacity: 1; } }
   ]]></style>
 
-  <rect x="1" y="1" width="958" height="283" rx="18" fill="url(#bgProj)" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#34D399" letter-spacing="1.6">03 // FEATURED WORK &amp; OPEN SOURCE</text>
-  <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">PRODUCTION PRS &amp; INTERNSHIP DELIVERY</text>
+  <g clip-path="url(#pOuterClip)">
+    <rect x="1" y="1" width="958" height="518" rx="18" fill="url(#bgP)"/>
+    <rect x="1" y="1" width="958" height="518" rx="18" fill="url(#pDots)"/>
+    <rect x="1" y="1" width="958" height="518" rx="18" fill="url(#pGlowBlue)"/>
+    <rect x="1" y="1" width="958" height="518" rx="18" fill="url(#pGlowRed)"/>
+    <rect class="beam-run" x="0" y="516" width="240" height="3" rx="1.5" fill="url(#pBeamGrad)"/>
+  </g>
+  <rect x="1" y="1" width="958" height="518" rx="18" fill="none" stroke="url(#pOuterBorder)" stroke-width="1.5"/>
 
-  <g transform="translate(36, 56)">
-    <g clip-path="url(#p1Clip)">
-      <rect x="0" y="0" width="284" height="204" rx="14" fill="url(#projTile)"/>
-      <rect x="0" y="0" width="284" height="3.5" fill="#F43F5E"/>
-      <rect class="top-shine" x="0" y="0" width="95" height="3.5" fill="url(#shimmerWhite)"/>
-    </g>
-    <rect class="p-border" x="0" y="0" width="284" height="204" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="18" y="18" width="132" height="22" rx="6" fill="#2A121D" stroke="#5C1D35" stroke-width="1"/>
-    <circle class="status-dot" cx="29" cy="29" r="3" fill="#FB7185"/>
-    <text x="89" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#FDA4AF">OPEN SOURCE · PR</text>
-    <text x="264" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">#1577</text>
-    <text x="18" y="68" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Rocket.Chat</text>
-    <text x="18" y="87" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#38BDF8">EmbeddedChat</text>
-    <text x="18" y="114" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">Identified a UI/component bug locally</text>
-    <text x="18" y="131" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">(Issue #1575) and submitted PR #1577</text>
-    <text x="18" y="148" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">with community approval via Storybook.</text>
-    <rect x="18" y="168" width="80" height="22" rx="6" fill="#192338"/>
-    <text x="58" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">TypeScript</text>
-    <rect x="106" y="168" width="76" height="22" rx="6" fill="#192338"/>
-    <text x="144" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">Storybook</text>
-    <rect x="190" y="168" width="46" height="22" rx="6" fill="#192338"/>
-    <text x="213" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#34D399">OSS</text>
+  <text x="38" y="42" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">03 / FEATURED WORK &amp; OPEN SOURCE</text>
+  <text x="38" y="88" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="35" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">BUILT IN THE OPEN. SHIPPED TO PROD.</text>
+  <text x="38" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">OPEN SOURCE PRS  /  PRODUCTION APPS  /  VERIFIED FIXES</text>
+
+  <g transform="translate(866, 64)">
+    <polygon class="slash-1" points="6,0 14,0 8,16 0,16" fill="#F43F5E"/>
+    <polygon class="slash-2" points="18,0 26,0 20,16 12,16" fill="#F43F5E"/>
+    <polygon class="slash-3" points="30,0 38,0 32,16 24,16" fill="#F43F5E"/>
   </g>
 
-  <g transform="translate(338, 56)">
-    <g clip-path="url(#p2Clip)">
-      <rect x="0" y="0" width="284" height="204" rx="14" fill="url(#projTile)"/>
-      <rect x="0" y="0" width="284" height="3.5" fill="#38BDF8"/>
-      <rect class="top-shine s2" x="0" y="0" width="95" height="3.5" fill="url(#shimmerWhite)"/>
+  <!-- CARD 1: ROCKET.CHAT -->
+  <g transform="translate(36, 144)">
+    <g class="card-float-1">
+      <g clip-path="url(#c1Clip)">
+        <rect x="0" y="0" width="284" height="328" rx="14" fill="url(#pCardBg)"/>
+        <rect x="0" y="0" width="284" height="3.5" fill="#F43F5E"/>
+        <rect class="top-gleam-1" x="0" y="0" width="95" height="3.5" fill="url(#pShimmer)"/>
+      </g>
+      <rect class="b-glow-1" x="0" y="0" width="284" height="328" rx="14" fill="none" stroke="#1D2B45" stroke-width="1.25"/>
+
+      <rect x="16" y="18" width="132" height="22" rx="6" fill="#2A121D" stroke="#5C1D35" stroke-width="1"/>
+      <circle class="status-dot" cx="27" cy="29" r="3" fill="#FB7185"/>
+      <text x="87" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#FDA4AF" letter-spacing="0.4">OPEN SOURCE · PR</text>
+      <text x="268" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="800" fill="#FB7185">#1577</text>
+
+      <g>
+        <rect x="16" y="52" width="252" height="114" rx="10" fill="url(#pMockBg)" stroke="#1B2A45" stroke-width="1"/>
+        <line x1="16" y1="72" x2="268" y2="72" stroke="#162238" stroke-width="1"/>
+        <circle cx="28" cy="62" r="2.6" fill="#F43F5E"/>
+        <circle cx="38" cy="62" r="2.6" fill="#FBBF24"/>
+        <circle cx="48" cy="62" r="2.6" fill="#34D399"/>
+        <text x="58" y="65" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8" fill="#64748B">storybook // EmbeddedChat</text>
+        <rect class="ci-pill" x="199" y="55.5" width="62" height="13" rx="3.5" fill="#09241E" stroke="#166534" stroke-width="0.8"/>
+        <text x="230" y="64.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="7" font-weight="700" fill="#34D399">APPROVED</text>
+
+        <g class="msg-1">
+          <circle cx="32" cy="90" r="7" fill="#1E293B" stroke="#F43F5E" stroke-width="1"/>
+          <text x="32" y="92.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="6.5" font-weight="800" fill="#FDA4AF">RC</text>
+          <rect x="45" y="81" width="140" height="18" rx="6" fill="#141F36" stroke="#233454" stroke-width="0.8"/>
+          <text x="53" y="93" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" fill="#CBD5E1">fix(ui): resolve #1575</text>
+        </g>
+
+        <g class="msg-2">
+          <rect x="78" y="106" width="158" height="18" rx="6" fill="#2A1322" stroke="#6B1D3B" stroke-width="0.8"/>
+          <text x="87" y="118" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" fill="#FDA4AF">PR #1577 verified locally ✓</text>
+          <circle cx="250" cy="115" r="7" fill="#1D4ED8"/>
+          <text x="250" y="117.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="6.5" font-weight="800" fill="#FFFFFF">JH</text>
+        </g>
+
+        <rect x="26" y="135" width="76" height="20" rx="10" fill="#0F192E" stroke="#1E3050" stroke-width="0.8"/>
+        <circle class="t-dot-1" cx="44" cy="145" r="2.6" fill="#38BDF8"/>
+        <circle class="t-dot-2" cx="55" cy="145" r="2.6" fill="#F43F5E"/>
+        <circle class="t-dot-3" cx="66" cy="145" r="2.6" fill="#34D399"/>
+        <text x="79" y="148" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="7.5" fill="#64748B">live</text>
+        <text x="258" y="148" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8" fill="#64748B">Issue #1575</text>
+      </g>
+
+      <text x="16" y="196" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC">Rocket.Chat</text>
+      <text x="16" y="215" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="600" fill="#38BDF8">RocketChat / EmbeddedChat</text>
+
+      <text x="16" y="240" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">Diagnosed a UI component bug locally and</text>
+      <text x="16" y="257" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">shipped a Storybook-verified fix with review.</text>
+
+      <text x="16" y="282" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#34D399">✓ Community Approved · Local Storybook</text>
+
+      <rect x="16" y="294" width="80" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="56" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">TypeScript</text>
+      <rect x="104" y="294" width="76" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="142" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">Storybook</text>
+      <rect x="188" y="294" width="52" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="214" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#FB7185">OSS</text>
     </g>
-    <rect class="p-border pb2" x="0" y="0" width="284" height="204" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="18" y="18" width="132" height="22" rx="6" fill="#0D2538" stroke="#1B4D72" stroke-width="1"/>
-    <circle class="status-dot" style="animation-delay: 0.7s" cx="29" cy="29" r="3" fill="#38BDF8"/>
-    <text x="89" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#7DD3FC">OPEN SOURCE · PR</text>
-    <text x="264" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">#335</text>
-    <text x="18" y="68" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">Accord Project</text>
-    <text x="18" y="87" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#38BDF8">template-engine</text>
-    <text x="18" y="114" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">Diagnosed local bug (Issue #334) and</text>
-    <text x="18" y="131" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">opened PR #335 with DCO sign-off and</text>
-    <text x="18" y="148" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">Snyk security checks passing cleanly.</text>
-    <rect x="18" y="168" width="80" height="22" rx="6" fill="#192338"/>
-    <text x="58" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">TypeScript</text>
-    <rect x="106" y="168" width="60" height="22" rx="6" fill="#192338"/>
-    <text x="136" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">Node.js</text>
-    <rect x="174" y="168" width="76" height="22" rx="6" fill="#192338"/>
-    <text x="212" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#34D399">DCO/Snyk</text>
   </g>
 
-  <g transform="translate(640, 56)">
-    <g clip-path="url(#p3Clip)">
-      <rect x="0" y="0" width="284" height="204" rx="14" fill="url(#projTile)"/>
-      <rect x="0" y="0" width="284" height="3.5" fill="#818CF8"/>
-      <rect class="top-shine s3" x="0" y="0" width="95" height="3.5" fill="url(#shimmerWhite)"/>
+  <!-- CARD 2: ACCORD PROJECT -->
+  <g transform="translate(338, 144)">
+    <g class="card-float-2">
+      <g clip-path="url(#c2Clip)">
+        <rect x="0" y="0" width="284" height="328" rx="14" fill="url(#pCardBg)"/>
+        <rect x="0" y="0" width="284" height="3.5" fill="#38BDF8"/>
+        <rect class="top-gleam-2" x="0" y="0" width="95" height="3.5" fill="url(#pShimmer)"/>
+      </g>
+      <rect class="b-glow-2" x="0" y="0" width="284" height="328" rx="14" fill="none" stroke="#1D2B45" stroke-width="1.25"/>
+
+      <rect x="16" y="18" width="132" height="22" rx="6" fill="#0D2538" stroke="#1B4D72" stroke-width="1"/>
+      <circle class="status-dot" style="animation-delay: 0.7s" cx="27" cy="29" r="3" fill="#38BDF8"/>
+      <text x="87" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#7DD3FC" letter-spacing="0.4">OPEN SOURCE · PR</text>
+      <text x="268" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="800" fill="#38BDF8">#335</text>
+
+      <g>
+        <g clip-path="url(#mock2Clip)">
+          <rect x="16" y="52" width="252" height="114" rx="10" fill="url(#pMockBg)"/>
+          <rect class="diff-scan" x="16" y="52" width="252" height="28" fill="url(#scanLineGrad)"/>
+        </g>
+        <rect x="16" y="52" width="252" height="114" rx="10" fill="none" stroke="#1B2A45" stroke-width="1"/>
+        <line x1="16" y1="72" x2="268" y2="72" stroke="#162238" stroke-width="1"/>
+        <circle cx="28" cy="62" r="2.6" fill="#F43F5E"/>
+        <circle cx="38" cy="62" r="2.6" fill="#FBBF24"/>
+        <circle cx="48" cy="62" r="2.6" fill="#34D399"/>
+        <text x="60" y="65" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" fill="#64748B">git diff // template-engine</text>
+
+        <rect x="24" y="79" width="236" height="15" rx="3" fill="#2A121B" opacity="0.85"/>
+        <text x="30" y="89.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" fill="#FDA4AF">- parseClause(rawInput)</text>
+
+        <rect x="24" y="98" width="236" height="15" rx="3" fill="#0B251F" opacity="0.9"/>
+        <text x="30" y="108.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" fill="#34D399">+ parseClause(validated, opts)</text>
+        <rect class="diff-cur" x="196" y="100.5" width="5.5" height="10" rx="1" fill="#38BDF8"/>
+
+        <text x="30" y="126" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8" fill="#64748B">git commit -s  // Issue #334</text>
+
+        <rect class="ci-pill" x="24" y="136" width="88" height="20" rx="5" fill="#09241E" stroke="#166534" stroke-width="0.9"/>
+        <text x="68" y="149" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" font-weight="800" fill="#34D399">✓ DCO SIGNED</text>
+
+        <rect class="ci-pill" style="animation-delay: 1.3s" x="120" y="136" width="90" height="20" rx="5" fill="#09241E" stroke="#166534" stroke-width="0.9"/>
+        <text x="165" y="149" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" font-weight="800" fill="#34D399">✓ SNYK PASS</text>
+      </g>
+
+      <text x="16" y="196" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC">Accord Project</text>
+      <text x="16" y="215" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="600" fill="#38BDF8">accordproject / template-engine</text>
+
+      <text x="16" y="240" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">Reproduced local engine bug (Issue #334)</text>
+      <text x="16" y="257" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">and opened PR #335 with clean CI checks.</text>
+
+      <text x="16" y="282" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#34D399">✓ DCO Sign-off · Snyk Security Green</text>
+
+      <rect x="16" y="294" width="80" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="56" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">TypeScript</text>
+      <rect x="104" y="294" width="60" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="134" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">Node.js</text>
+      <rect x="172" y="294" width="76" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="210" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#34D399">DCO / Snyk</text>
     </g>
-    <rect class="p-border pb3" x="0" y="0" width="284" height="204" rx="14" fill="none" stroke="#1E293B" stroke-width="1.2"/>
-    <rect x="18" y="18" width="138" height="22" rx="6" fill="#1E1B3A" stroke="#3E367A" stroke-width="1"/>
-    <circle class="status-dot" style="animation-delay: 1.4s" cx="29" cy="29" r="3" fill="#A78BFA"/>
-    <text x="92" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#C4B5FD">INTERNSHIP BUILD</text>
-    <text x="264" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">WEB</text>
-    <text x="18" y="68" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="17" font-weight="800" fill="#F8FAFC">MediConnect Admin</text>
-    <text x="18" y="87" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#A5B4FC">ClinchEdge Solutions</text>
-    <text x="18" y="114" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">Healthcare administration platform</text>
-    <text x="18" y="131" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">engineered during SWE internship with</text>
-    <text x="18" y="148" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.6" fill="#94A3B8">responsive UI and structured workflows.</text>
-    <rect x="18" y="168" width="80" height="22" rx="6" fill="#192338"/>
-    <text x="58" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">JavaScript</text>
-    <rect x="106" y="168" width="70" height="22" rx="6" fill="#192338"/>
-    <text x="141" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">Tailwind</text>
-    <rect x="184" y="168" width="64" height="22" rx="6" fill="#192338"/>
-    <text x="216" y="182.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#CBD5E1">Express</text>
   </g>
+
+  <!-- CARD 3: MEDICONNECT ADMIN -->
+  <g transform="translate(640, 144)">
+    <g class="card-float-3">
+      <g clip-path="url(#c3Clip)">
+        <rect x="0" y="0" width="284" height="328" rx="14" fill="url(#pCardBg)"/>
+        <rect x="0" y="0" width="284" height="3.5" fill="#818CF8"/>
+        <rect class="top-gleam-3" x="0" y="0" width="95" height="3.5" fill="url(#pShimmer)"/>
+      </g>
+      <rect class="b-glow-3" x="0" y="0" width="284" height="328" rx="14" fill="none" stroke="#1D2B45" stroke-width="1.25"/>
+
+      <rect x="16" y="18" width="138" height="22" rx="6" fill="#1E1B3A" stroke="#3E367A" stroke-width="1"/>
+      <circle class="status-dot" style="animation-delay: 1.4s" cx="27" cy="29" r="3" fill="#A78BFA"/>
+      <text x="90" y="32.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#C4B5FD" letter-spacing="0.4">INTERNSHIP BUILD</text>
+      <text x="268" y="33" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="800" fill="#A5B4FC">WEB</text>
+
+      <g>
+        <rect x="16" y="52" width="252" height="114" rx="10" fill="url(#pMockBg)" stroke="#1B2A45" stroke-width="1"/>
+        <line x1="16" y1="72" x2="268" y2="72" stroke="#162238" stroke-width="1"/>
+        <circle cx="28" cy="62" r="2.6" fill="#F43F5E"/>
+        <circle cx="38" cy="62" r="2.6" fill="#FBBF24"/>
+        <circle cx="48" cy="62" r="2.6" fill="#34D399"/>
+        <text x="60" y="65" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.2" fill="#64748B">mediconnect // admin.ui</text>
+
+        <rect x="24" y="79" width="44" height="78" rx="6" fill="#0D1628" stroke="#1B2A45" stroke-width="0.8"/>
+        <rect x="30" y="87" width="32" height="5" rx="2.5" fill="#818CF8"/>
+        <rect x="30" y="98" width="24" height="4" rx="2" fill="#334155"/>
+        <rect x="30" y="108" width="28" height="4" rx="2" fill="#334155"/>
+        <rect x="30" y="118" width="20" height="4" rx="2" fill="#334155"/>
+        <circle class="status-dot" cx="34" cy="145" r="3" fill="#34D399"/>
+        <text x="41" y="147.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="6.8" fill="#64748B">SYNC</text>
+
+        <rect x="76" y="79" width="88" height="32" rx="6" fill="#0D1628" stroke="#1B2A45" stroke-width="0.8"/>
+        <text x="84" y="91" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="6.8" fill="#64748B">PATIENTS</text>
+        <text x="84" y="105" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#38BDF8">ACTIVE</text>
+
+        <rect x="172" y="79" width="88" height="32" rx="6" fill="#0D1628" stroke="#1B2A45" stroke-width="0.8"/>
+        <text x="180" y="91" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="6.8" fill="#64748B">WORKFLOW</text>
+        <text x="180" y="105" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#34D399">99.9%</text>
+
+        <rect x="76" y="117" width="184" height="40" rx="6" fill="#0D1628" stroke="#1B2A45" stroke-width="0.8"/>
+        <rect class="chart-bar cb1" x="86"  y="136" width="8" height="15" rx="2" fill="#38BDF8"/>
+        <rect class="chart-bar cb2" x="99"  y="129" width="8" height="22" rx="2" fill="#818CF8"/>
+        <rect class="chart-bar cb3" x="112" y="134" width="8" height="17" rx="2" fill="#38BDF8"/>
+        <rect class="chart-bar cb4" x="125" y="125" width="8" height="26" rx="2" fill="#34D399"/>
+        <rect class="chart-bar cb5" x="138" y="131" width="8" height="20" rx="2" fill="#818CF8"/>
+        <rect class="chart-bar cb6" x="151" y="127" width="8" height="24" rx="2" fill="#38BDF8"/>
+
+        <path d="M 172,140 L 188,140 L 194,126 L 201,149 L 208,133 L 214,140 L 250,140" fill="none" stroke="#34D399" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" opacity="0.85"/>
+        <circle r="2.8" fill="#34D399" opacity="0">
+          <animateMotion dur="2.2s" repeatCount="indefinite" path="M 172,140 L 188,140 L 194,126 L 201,149 L 208,133 L 214,140 L 250,140"/>
+          <animate attributeName="opacity" values="0;1;1;0" dur="2.2s" repeatCount="indefinite"/>
+        </circle>
+      </g>
+
+      <text x="16" y="196" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="19" font-weight="900" fill="#F8FAFC">MediConnect Admin</text>
+      <text x="16" y="215" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="600" fill="#A5B4FC">ClinchEdge Solutions · SWE Intern</text>
+
+      <text x="16" y="240" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">Healthcare administration platform built</text>
+      <text x="16" y="257" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.2" fill="#94A3B8">with responsive UI &amp; structured workflows.</text>
+
+      <text x="16" y="282" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#A5B4FC">✓ Internship Delivery · Team Git Flow</text>
+
+      <rect x="16" y="294" width="80" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="56" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">JavaScript</text>
+      <rect x="104" y="294" width="70" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="139" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">Tailwind</text>
+      <rect x="182" y="294" width="66" height="22" rx="6" fill="#141E33" stroke="#1E2E4A" stroke-width="0.9"/>
+      <text x="215" y="308.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#CBD5E1">Express</text>
+    </g>
+  </g>
+
+  <text x="38" y="498" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.8" font-weight="600" fill="#64748B" letter-spacing="1.6">EVERY COMMIT TELLS A STORY.</text>
+  <text x="922" y="498" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.8" font-weight="600" fill="#64748B" letter-spacing="1.4">INSPECT PRS &amp; BUILDS VIA LINKS BELOW ↗</text>
 </svg>
