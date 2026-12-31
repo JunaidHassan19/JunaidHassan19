@@ -1,6 +1,6 @@
 <!-- Profile README for github.com/JunaidHassan19. Keep this file and assets/ at repository root. -->
 <p align="center">
-  <img src="./assets/hero.svg?v=4" width="100%" alt="Junaid Hassan — CS'26 Full-Stack Web Developer and Open Source Contributor. Building scalable web apps with JavaScript, TypeScript, Node.js, and Express, and contributing to Rocket.Chat and Accord Project." />
+  <img src="./assets/hero.svg?v=12" width="100%" alt="Junaid Hassan — CS'26 Full-Stack Web Developer and Open Source Contributor. Building scalable web apps with JavaScript, TypeScript, Node.js, and Express, and contributing to Rocket.Chat and Accord Project." />
 </p>
 
 <img src="./assets/about-life.svg?v=5" width="100%" alt="Junaid's focus: full-stack web development, open source and GSoC 2027, data structures and algorithms, and real-world software engineering." />
