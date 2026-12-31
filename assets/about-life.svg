@@ -1,78 +1,379 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 260" width="960" height="260" role="img" aria-label="Junaid's focus: full-stack development, open source and GSoC 2027, algorithms and DSA, and practical software engineering.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-label="Junaid Hassan: From thought to thing (Ideate, Engineer, Ship) and Life beyond code (Open Source, Engineering Craft, and DSA Problem Solving).">
   <defs>
-    <linearGradient id="cardBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="alBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050912"/>
+      <stop offset="55%" stop-color="#081020"/>
+      <stop offset="100%" stop-color="#090A16"/>
     </linearGradient>
-    <linearGradient id="tileBg" x1="0%" y1="0%" x2="0%" y2="100%">
-      <stop offset="0%" stop-color="#131B2E"/>
-      <stop offset="100%" stop-color="#0F1626"/>
+    <linearGradient id="alBorderBlue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#17233A"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.55"/>
     </linearGradient>
+    <linearGradient id="alBorderMix" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#17233A"/>
+      <stop offset="100%" stop-color="#6B1D3B"/>
+    </linearGradient>
+    <linearGradient id="termBoxBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0A1222"/>
+      <stop offset="100%" stop-color="#070D19"/>
+    </linearGradient>
+    <linearGradient id="stageBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#080E1C"/>
+    </linearGradient>
+    <linearGradient id="progGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#3B82F6"/>
+      <stop offset="65%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#F43F5E"/>
+    </linearGradient>
+    <radialGradient id="s1Glow" cx="35%" cy="45%" r="55%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.26"/>
+      <stop offset="100%" stop-color="#080E1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="s2Glow" cx="25%" cy="50%" r="55%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#080E1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="s3Glow" cx="75%" cy="55%" r="55%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#080E1C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="mcTop" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#2563EB" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="mcLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1D4ED8" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#0F2557" stop-opacity="0.92"/>
+    </linearGradient>
+    <linearGradient id="mcRightBlue" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#172E6E" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="mcRightRed" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#4C1D4F" stop-opacity="0.9"/>
+    </linearGradient>
+    <pattern id="alDots" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#1E293B" opacity="0.65"/>
+    </pattern>
+    <clipPath id="leftCardClip"><rect x="1" y="1" width="470" height="518" rx="18"/></clipPath>
+    <clipPath id="rightCardClip"><rect x="489" y="1" width="470" height="518" rx="18"/></clipPath>
+    <clipPath id="stageClip"><rect x="0" y="0" width="414" height="222" rx="12"/></clipPath>
   </defs>
 
   <style><![CDATA[
-    .card-glow { animation: borderPulse 6s ease-in-out infinite; }
-    .c1 { animation-delay: 0s; }
-    .c2 { animation-delay: 1.5s; }
-    .c3 { animation-delay: 3.0s; }
-    .c4 { animation-delay: 4.5s; }
-    .icon-float { animation: iconBob 3.8s ease-in-out infinite; }
-    .live-dot { animation: dotBlink 2.2s ease-in-out infinite; }
+    .t-cursor { animation: cBlink 1s steps(1, end) infinite; }
+    .step-1 { animation: stepGlowBlue 6s ease-in-out infinite 0s; }
+    .step-2 { animation: stepGlowBlue 6s ease-in-out infinite 2s; }
+    .step-3 { animation: stepGlowRed  6s ease-in-out infinite 4s; }
+    .arrow-1 { animation: arrPulse 6s ease-in-out infinite 0.7s; }
+    .arrow-2 { animation: arrPulse 6s ease-in-out infinite 2.7s; }
+    .feat-1 { animation: featLit 6s ease-in-out infinite 0s; }
+    .feat-2 { animation: featLit 6s ease-in-out infinite 2s; }
+    .feat-3 { animation: featLit 6s ease-in-out infinite 4s; }
 
-    @keyframes borderPulse { 0%, 100% { stroke: #1E293B; } 50% { stroke: #38BDF8; } }
-    @keyframes iconBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
-    @keyframes dotBlink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+    .slide-1 { animation: slideShow 12s ease-in-out infinite 0s; }
+    .slide-2 { animation: slideShow 12s ease-in-out infinite 4s; opacity: 0; }
+    .slide-3 { animation: slideShow 12s ease-in-out infinite 8s; opacity: 0; }
+    .prog-fill { transform-box: fill-box; transform-origin: left center; animation: progRun 4s linear infinite; }
+
+    .w-bar { transform-box: fill-box; transform-origin: center; animation: waveDance 1.6s ease-in-out infinite; }
+    .acc-badge { animation: accPulse 2.4s ease-in-out infinite; }
+    .cube-bob { animation: bobY 3.8s ease-in-out infinite; }
+    .pr-ping { animation: dotPulse 2s ease-in-out infinite; }
+
+    @keyframes cBlink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes stepGlowBlue {
+      0%, 28%, 100% { stroke: #1E3A5F; fill: #0C1629; }
+      10%, 20% { stroke: #38BDF8; fill: #102342; }
+    }
+    @keyframes stepGlowRed {
+      0%, 28%, 100% { stroke: #4C1D35; fill: #141020; }
+      10%, 20% { stroke: #F43F5E; fill: #241125; }
+    }
+    @keyframes arrPulse { 0%, 28%, 100% { opacity: 0.35; } 14% { opacity: 1; } }
+    @keyframes featLit { 0%, 30%, 100% { opacity: 0.85; } 15% { opacity: 1; } }
+    @keyframes slideShow {
+      0%   { opacity: 0; transform: translateY(6px); }
+      4%   { opacity: 1; transform: translateY(0px); }
+      29%  { opacity: 1; transform: translateY(0px); }
+      33.3%{ opacity: 0; transform: translateY(-6px); }
+      100% { opacity: 0; transform: translateY(-6px); }
+    }
+    @keyframes progRun {
+      0%   { transform: scaleX(0.02); opacity: 0.9; }
+      94%  { transform: scaleX(1); opacity: 1; }
+      100% { transform: scaleX(1); opacity: 0.25; }
+    }
+    @keyframes waveDance {
+      0%, 100% { transform: scaleY(0.45); opacity: 0.55; }
+      50% { transform: scaleY(1.15); opacity: 1; }
+    }
+    @keyframes accPulse { 0%, 100% { stroke: #166534; } 50% { stroke: #34D399; } }
+    @keyframes bobY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes dotPulse { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
   ]]></style>
 
-  <rect x="1" y="1" width="958" height="258" rx="18" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
-  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">01 // FOCUS &amp; ENGINEERING</text>
-  <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">BUILDING WITH CLARITY &amp; CONSISTENCY</text>
+  <!-- LEFT CARD: 01 / FROM THOUGHT TO THING -->
+  <g clip-path="url(#leftCardClip)">
+    <rect x="1" y="1" width="470" height="518" rx="18" fill="url(#alBg)"/>
+    <rect x="1" y="1" width="470" height="518" rx="18" fill="url(#alDots)"/>
+  </g>
+  <rect x="1" y="1" width="470" height="518" rx="18" fill="none" stroke="url(#alBorderBlue)" stroke-width="1.4"/>
 
-  <g transform="translate(36, 56)">
-    <rect class="card-glow c1" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <g class="icon-float">
-      <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2438" stroke="#1D4E73" stroke-width="1"/>
-      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">&lt;/&gt;</text>
+  <text x="30" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">01  /  FROM THOUGHT TO THING</text>
+  <text x="30" y="80" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="33" font-weight="900" fill="#F8FAFC" letter-spacing="-0.4">IDEAS. BUILT WELL.</text>
+
+  <g transform="translate(28, 102)">
+    <rect x="0" y="0" width="414" height="178" rx="12" fill="url(#termBoxBg)" stroke="#182640" stroke-width="1.2"/>
+    <line x1="0" y1="30" x2="414" y2="30" stroke="#162238" stroke-width="1"/>
+    <circle cx="16" cy="15" r="3.6" fill="#F43F5E" opacity="0.85"/>
+    <circle cx="29" cy="15" r="3.6" fill="#FBBF24" opacity="0.85"/>
+    <circle cx="42" cy="15" r="3.6" fill="#34D399" opacity="0.85"/>
+    <text x="58" y="18.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#64748B">github.com / JunaidHassan19 / build</text>
+
+    <text x="16" y="57" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" fill="#38BDF8">&gt; <tspan fill="#93C5FD">turn_curiosity_into_impact()</tspan></text>
+    <rect class="t-cursor" x="240" y="45.5" width="7.5" height="14" rx="1.5" fill="#38BDF8"/>
+
+    <g transform="translate(16, 78)">
+      <rect class="step-1" x="0" y="0" width="114" height="78" rx="9" fill="#0C1629" stroke="#1E3A5F" stroke-width="1.2"/>
+      <text x="14" y="34" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#3B82F6">01</text>
+      <text x="14" y="58" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#94A3B8" letter-spacing="1.2">IDEATE</text>
+
+      <path class="arrow-1" d="M120,39 L129,39 M126,35 L130,39 L126,43" fill="none" stroke="#38BDF8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect class="step-2" x="134" y="0" width="114" height="78" rx="9" fill="#0C1629" stroke="#1E3A5F" stroke-width="1.2"/>
+      <text x="148" y="34" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#3B82F6">02</text>
+      <text x="148" y="58" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#94A3B8" letter-spacing="1.2">ENGINEER</text>
+
+      <path class="arrow-2" d="M254,39 L263,39 M260,35 L264,39 L260,43" fill="none" stroke="#F43F5E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+      <rect class="step-3" x="268" y="0" width="114" height="78" rx="9" fill="#141020" stroke="#4C1D35" stroke-width="1.2"/>
+      <text x="282" y="34" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="900" fill="#F43F5E">03</text>
+      <text x="282" y="58" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="700" fill="#94A3B8" letter-spacing="1.2">SHIP</text>
     </g>
-    <circle class="live-dot" cx="416" cy="20" r="3" fill="#38BDF8"/>
-    <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Full-Stack Web Development</text>
-    <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Building clean backends with Node.js, Express &amp; TS</text>
-    <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">while advancing through the complete MERN stack.</text>
   </g>
 
-  <g transform="translate(490, 56)">
-    <rect class="card-glow c2" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <g class="icon-float" style="animation-delay: 0.9s">
-      <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2922" stroke="#185C4B" stroke-width="1"/>
-      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#34D399">PR</text>
+  <g transform="translate(30, 310)">
+    <g class="feat-1">
+      <rect x="0" y="2" width="38" height="38" rx="9" fill="#0B1930" stroke="#1E3A5F" stroke-width="1"/>
+      <text x="19" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="800" fill="#38BDF8">&lt;/&gt;</text>
+      <text x="54" y="18" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">Full-Stack Web Development</text>
+      <text x="54" y="37" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">From JS &amp; TypeScript UIs to Node &amp; Express APIs.</text>
     </g>
-    <circle class="live-dot" style="animation-delay: 0.55s" cx="416" cy="20" r="3" fill="#34D399"/>
-    <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Open Source &amp; GSoC ’27</text>
-    <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Actively diagnosing bugs and shipping verified PRs</text>
-    <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">to Rocket.Chat and Accord Project codebases.</text>
+    <line x1="0" y1="56" x2="410" y2="56" stroke="#131E33" stroke-width="1"/>
+    <g class="feat-2" transform="translate(0, 68)">
+      <rect x="0" y="2" width="38" height="38" rx="9" fill="#0B1930" stroke="#1E3A5F" stroke-width="1"/>
+      <circle cx="14" cy="15" r="2.6" fill="none" stroke="#38BDF8" stroke-width="1.7"/>
+      <circle cx="14" cy="27" r="2.6" fill="none" stroke="#38BDF8" stroke-width="1.7"/>
+      <circle cx="25" cy="19" r="2.6" fill="none" stroke="#38BDF8" stroke-width="1.7"/>
+      <path d="M14,17.6 L14,24.4 M14,24.4 C14,21 25,24 25,21.6" fill="none" stroke="#38BDF8" stroke-width="1.7"/>
+      <text x="54" y="18" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">Open Source &amp; GSoC ’27</text>
+      <text x="54" y="37" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">Shipping real bug fixes to Rocket.Chat &amp; Accord.</text>
+    </g>
+    <line x1="0" y1="124" x2="410" y2="124" stroke="#131E33" stroke-width="1"/>
+    <g class="feat-3" transform="translate(0, 136)">
+      <rect x="0" y="2" width="38" height="38" rx="9" fill="#210E1B" stroke="#5C1D35" stroke-width="1"/>
+      <text x="19" y="25" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="800" fill="#F43F5E">O(n)</text>
+      <text x="54" y="18" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="800" fill="#F8FAFC">DSA &amp; Problem Solving</text>
+      <text x="54" y="37" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">Graphs, DP, Trees &amp; clean C++ / Java logic.</text>
+    </g>
   </g>
 
-  <g transform="translate(36, 154)">
-    <rect class="card-glow c3" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <g class="icon-float" style="animation-delay: 1.8s">
-      <rect x="16" y="20" width="40" height="40" rx="9" fill="#1E1B3A" stroke="#3B3475" stroke-width="1"/>
-      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#818CF8">O(n)</text>
+  <!-- RIGHT CARD: 02 / LIFE OUTSIDE THE COMMIT -->
+  <g clip-path="url(#rightCardClip)">
+    <rect x="489" y="1" width="470" height="518" rx="18" fill="url(#alBg)"/>
+    <rect x="489" y="1" width="470" height="518" rx="18" fill="url(#alDots)"/>
+  </g>
+  <rect x="489" y="1" width="470" height="518" rx="18" fill="none" stroke="url(#alBorderMix)" stroke-width="1.4"/>
+
+  <text x="518" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">02  /  LIFE OUTSIDE THE COMMIT</text>
+  <text x="518" y="80" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="33" font-weight="900" fill="#F8FAFC" letter-spacing="-0.4">LIFE BEYOND CODE.</text>
+
+  <rect x="516" y="102" width="414" height="2.6" rx="1.3" fill="#162238"/>
+  <rect class="prog-fill" x="516" y="102" width="414" height="2.6" rx="1.3" fill="url(#progGrad)"/>
+
+  <!-- SLIDE 01 / 03: OPEN SOURCE -->
+  <g class="slide-1">
+    <g transform="translate(516, 118)">
+      <g clip-path="url(#stageClip)">
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#stageBg)"/>
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#s1Glow)"/>
+      </g>
+      <rect x="0" y="0" width="414" height="222" rx="12" fill="none" stroke="#182640" stroke-width="1.2"/>
+
+      <rect x="18" y="18" width="136" height="150" rx="10" fill="#070E1C" stroke="#1E3A5F" stroke-width="1.1"/>
+      <g class="cube-bob">
+        <polygon points="86.0,48.0 115.4,65.0 86.0,82.0 56.6,65.0" fill="url(#mcTop)"/>
+        <polygon points="56.6,65.0 86.0,82.0 86.0,116.0 56.6,99.0" fill="url(#mcLeft)"/>
+        <polygon points="86.0,82.0 115.4,65.0 115.4,99.0 86.0,116.0" fill="url(#mcRightBlue)"/>
+        <polygon points="86.0,48.0 115.4,65.0 115.4,99.0 86.0,116.0 56.6,99.0 56.6,65.0" fill="none" stroke="#93C5FD" stroke-width="1.2"/>
+        <text x="86" y="90" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="900" fill="#FFFFFF">JH</text>
+      </g>
+      <rect x="38" y="138" width="96" height="20" rx="5" fill="#0C1E38" stroke="#1D4ED8" stroke-width="0.9"/>
+      <circle class="pr-ping" cx="49" cy="148" r="2.8" fill="#34D399"/>
+      <text x="58" y="151.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#93C5FD" letter-spacing="0.6">OPEN SOURCE</text>
+
+      <rect x="254" y="32" width="60" height="40" rx="10" fill="#F43F5E"/>
+      <circle cx="274" cy="46" r="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="274" cy="60" r="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <circle cx="294" cy="52" r="3" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+      <path d="M274,49 L274,57 M274,57 C274,53 294,56 294,55" fill="none" stroke="#FFFFFF" stroke-width="2"/>
+
+      <text x="284" y="96" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#CBD5E1" letter-spacing="1.2">BUILD. SHARE. CONTRIBUTE.</text>
+      <rect x="172" y="114" width="110" height="22" rx="6" fill="#0C182D" stroke="#1E3A5F" stroke-width="0.9"/>
+      <text x="227" y="128.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9" fill="#38BDF8">Rocket.Chat #1577</text>
+      <rect x="290" y="114" width="108" height="22" rx="6" fill="#0C182D" stroke="#1E3A5F" stroke-width="0.9"/>
+      <text x="344" y="128.5" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9" fill="#34D399">Accord PR #335</text>
+      <text x="284" y="156" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9" fill="#64748B">DCO SIGNED · STORYBOOK VERIFIED</text>
+      <rect class="w-bar" style="animation-delay: 0.00s" x="20" y="195.0" width="4" height="6" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.08s" x="29" y="193.0" width="4" height="10" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.16s" x="38" y="190.0" width="4" height="16" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.24s" x="47" y="192.0" width="4" height="12" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.32s" x="56" y="187.0" width="4" height="22" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.40s" x="65" y="191.0" width="4" height="14" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.48s" x="74" y="194.0" width="4" height="8" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.56s" x="83" y="189.0" width="4" height="18" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.64s" x="92" y="185.0" width="4" height="26" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.72s" x="101" y="190.0" width="4" height="16" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.80s" x="110" y="193.0" width="4" height="10" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.88s" x="119" y="186.0" width="4" height="24" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.96s" x="128" y="183.0" width="4" height="30" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 1.04s" x="137" y="189.0" width="4" height="18" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.12s" x="146" y="192.0" width="4" height="12" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.20s" x="155" y="188.0" width="4" height="20" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.28s" x="164" y="184.0" width="4" height="28" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 1.36s" x="173" y="190.5" width="4" height="15" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.44s" x="182" y="193.5" width="4" height="9" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.52s" x="191" y="187.0" width="4" height="22" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.60s" x="200" y="191.0" width="4" height="14" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 1.68s" x="209" y="194.0" width="4" height="8" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.76s" x="218" y="189.0" width="4" height="18" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.84s" x="227" y="185.0" width="4" height="26" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 1.92s" x="236" y="188.0" width="4" height="20" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 2.00s" x="245" y="192.0" width="4" height="12" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 2.08s" x="254" y="184.0" width="4" height="28" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 2.16s" x="263" y="190.0" width="4" height="16" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 2.24s" x="272" y="193.0" width="4" height="10" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 2.32s" x="281" y="187.0" width="4" height="22" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.00s" x="290" y="191.0" width="4" height="14" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.08s" x="299" y="193.5" width="4" height="9" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.16s" x="308" y="189.0" width="4" height="18" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.24s" x="317" y="186.0" width="4" height="24" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.32s" x="326" y="190.0" width="4" height="16" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.40s" x="335" y="193.0" width="4" height="10" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.48s" x="344" y="188.0" width="4" height="20" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.56s" x="353" y="191.0" width="4" height="14" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.64s" x="362" y="194.0" width="4" height="8" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.72s" x="371" y="191.0" width="4" height="14" rx="2" fill="#3B82F6"/>
+      <rect class="w-bar" style="animation-delay: 0.80s" x="380" y="193.0" width="4" height="10" rx="2" fill="#60A5FA"/>
+      <rect class="w-bar" style="animation-delay: 0.88s" x="389" y="195.0" width="4" height="6" rx="2" fill="#3B82F6"/>
     </g>
-    <circle class="live-dot" style="animation-delay: 1.1s" cx="416" cy="20" r="3" fill="#818CF8"/>
-    <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Data Structures &amp; Algorithms</text>
-    <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Completed full DSA in C++ &amp; Java covering Graphs,</text>
-    <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">DP, Trees, Tries, Heaps, and Segment Trees.</text>
+
+    <text x="518" y="382" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">MAKE IT CLICK.</text>
+    <text x="518" y="420" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="27" font-weight="900" fill="#F8FAFC">Open Source</text>
+    <text x="518" y="446" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#94A3B8">Learning in public. Contributing back to GSoC orgs.</text>
+
+    <line x1="518" y1="474" x2="930" y2="474" stroke="#141F35" stroke-width="1"/>
+    <text x="518" y="498" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#64748B"><tspan fill="#38BDF8">01</tspan> / 03</text>
+    <g transform="translate(894, 485)">
+      <polygon points="5,0 11,0 6,13 0,13" fill="#3B82F6"/>
+      <polygon points="14,0 20,0 15,13 9,13" fill="#3B82F6"/>
+      <polygon points="23,0 29,0 24,13 18,13" fill="#3B82F6"/>
+    </g>
   </g>
 
-  <g transform="translate(490, 154)">
-    <rect class="card-glow c4" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <g class="icon-float" style="animation-delay: 2.7s">
-      <rect x="16" y="20" width="40" height="40" rx="9" fill="#2A1F0D" stroke="#6B4A14" stroke-width="1"/>
-      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13.5" font-weight="700" fill="#FBBF24">DEV</text>
+  <!-- SLIDE 02 / 03: FULL-STACK CRAFT -->
+  <g class="slide-2">
+    <g transform="translate(516, 118)">
+      <g clip-path="url(#stageClip)">
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#stageBg)"/>
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#s2Glow)"/>
+      </g>
+      <rect x="0" y="0" width="414" height="222" rx="12" fill="none" stroke="#2D1B30" stroke-width="1.2"/>
+
+      <rect x="18" y="18" width="144" height="186" rx="10" fill="#070D19" stroke="#3B1D36" stroke-width="1.1"/>
+      <line x1="18" y1="30" x2="18" y2="145" stroke="#38BDF8" stroke-width="2" opacity="0.65"/>
+      <line x1="162" y1="65" x2="162" y2="188" stroke="#F43F5E" stroke-width="2" opacity="0.7"/>
+      <g class="cube-bob">
+        <polygon points="90.0,56.0 122.9,75.0 90.0,94.0 57.1,75.0" fill="url(#mcTop)"/>
+        <polygon points="57.1,75.0 90.0,94.0 90.0,132.0 57.1,113.0" fill="url(#mcLeft)"/>
+        <polygon points="90.0,94.0 122.9,75.0 122.9,113.0 90.0,132.0" fill="url(#mcRightRed)"/>
+        <polygon points="90.0,56.0 122.9,75.0 122.9,113.0 90.0,132.0 57.1,113.0 57.1,75.0" fill="none" stroke="#93C5FD" stroke-width="1.3"/>
+        <text x="90" y="102" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="900" fill="#FFFFFF">JH</text>
+      </g>
+      <text x="90" y="186" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#94A3B8" letter-spacing="0.8">JUNAID / BUILDER</text>
+
+      <g transform="translate(188, 42)">
+        <text x="0" y="16" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="900" fill="#F43F5E">01</text>
+        <text x="40" y="13" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">FIND THE GAP</text>
+        <line x1="40" y1="24" x2="196" y2="24" stroke="#1E293B" stroke-width="1"/>
+
+        <text x="0" y="72" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="900" fill="#F43F5E">02</text>
+        <text x="40" y="69" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">BUILD YOUR PLAN</text>
+        <line x1="40" y1="80" x2="196" y2="80" stroke="#1E293B" stroke-width="1"/>
+
+        <text x="0" y="128" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="24" font-weight="900" fill="#F43F5E">03</text>
+        <text x="40" y="125" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="700" fill="#E2E8F0" letter-spacing="1.2">SHIP THE PR</text>
+      </g>
     </g>
-    <circle class="live-dot" style="animation-delay: 1.65s" cx="416" cy="20" r="3" fill="#FBBF24"/>
-    <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Real-World Engineering</text>
-    <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Internship experience shipping MediConnect Admin</text>
-    <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">at ClinchEdge Solutions with collaborative Git.</text>
+
+    <text x="518" y="382" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">MAKE THE NEXT MOVE.</text>
+    <text x="518" y="420" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="27" font-weight="900" fill="#F8FAFC">Full-Stack Craft</text>
+    <text x="518" y="446" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#94A3B8">Practical web systems built for real-world users.</text>
+
+    <line x1="518" y1="474" x2="930" y2="474" stroke="#141F35" stroke-width="1"/>
+    <text x="518" y="498" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#64748B"><tspan fill="#F43F5E">02</tspan> / 03</text>
+    <g transform="translate(894, 485)">
+      <polygon points="5,0 11,0 6,13 0,13" fill="#F43F5E"/>
+      <polygon points="14,0 20,0 15,13 9,13" fill="#F43F5E"/>
+      <polygon points="23,0 29,0 24,13 18,13" fill="#F43F5E"/>
+    </g>
+  </g>
+
+  <!-- SLIDE 03 / 03: ALGORITHMS & DSA -->
+  <g class="slide-3">
+    <g transform="translate(516, 118)">
+      <g clip-path="url(#stageClip)">
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#stageBg)"/>
+        <rect x="0" y="0" width="414" height="222" rx="12" fill="url(#s3Glow)"/>
+      </g>
+      <rect x="0" y="0" width="414" height="222" rx="12" fill="none" stroke="#182640" stroke-width="1.2"/>
+
+      <text x="22" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" font-weight="700" fill="#60A5FA">problem.solve()</text>
+      <rect class="acc-badge" x="308" y="20" width="84" height="24" rx="6" fill="#07221B" stroke="#166534" stroke-width="1.2"/>
+      <text x="350" y="36" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="800" fill="#34D399" letter-spacing="1">ACCEPTED</text>
+      <line x1="22" y1="58" x2="392" y2="58" stroke="#162238" stroke-width="1"/>
+
+      <text x="22" y="84" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.4">APPROACH</text>
+      <text x="22" y="104" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Understand -&gt; simplify</text>
+
+      <text x="22" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.4">DISCIPLINE</text>
+      <text x="22" y="152" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">Think before you type</text>
+
+      <text x="22" y="180" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="600" fill="#64748B" letter-spacing="1.4">RESULT</text>
+      <text x="22" y="200" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#34D399">All tests passed · C++ &amp; Java</text>
+
+      <g transform="translate(336, 134)">
+        <circle cx="0" cy="0" r="35" fill="#0B182E" stroke="#1E3A5F" stroke-width="1.2"/>
+        <path d="M-12,-6 L-3,4 L14,-13" fill="none" stroke="#38BDF8" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+        <text x="0" y="20" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#60A5FA">O(n log n)</text>
+      </g>
+    </g>
+
+    <text x="518" y="382" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">CHASE THE ELEGANT SOLUTION.</text>
+    <text x="518" y="420" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="27" font-weight="900" fill="#F8FAFC">Algorithms &amp; DSA</text>
+    <text x="518" y="446" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#94A3B8">Sharpening logic across Graphs, DP, Trees &amp; Heaps.</text>
+
+    <line x1="518" y1="474" x2="930" y2="474" stroke="#141F35" stroke-width="1"/>
+    <text x="518" y="498" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="700" fill="#64748B"><tspan fill="#38BDF8">03</tspan> / 03</text>
+    <g transform="translate(894, 485)">
+      <polygon points="5,0 11,0 6,13 0,13" fill="#3B82F6"/>
+      <polygon points="14,0 20,0 15,13 9,13" fill="#3B82F6"/>
+      <polygon points="23,0 29,0 24,13 18,13" fill="#3B82F6"/>
+    </g>
   </g>
 </svg>
