@@ -36,9 +36,7 @@
       <stop offset="0%" stop-color="#2563EB" stop-opacity="0.68"/>
       <stop offset="100%" stop-color="#172E6E" stop-opacity="0.84"/>
     </linearGradient>
-    <clipPath id="engClip">
-      <rect x="1" y="1" width="958" height="558" rx="18"/>
-    </clipPath>
+    <clipPath id="engClip"><rect x="1" y="1" width="958" height="558" rx="18"/></clipPath>
   </defs>
 
   <style><![CDATA[

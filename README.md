@@ -1,11 +1,11 @@
 <!-- Profile README for github.com/JunaidHassan19. Keep this file and assets/ at repository root. -->
 <p align="center">
-  <img src="./assets/hero.svg?v=2" width="100%" alt="Junaid Hassan — CS'26 Full-Stack Web Developer and Open Source Contributor. Building scalable web apps with JavaScript, TypeScript, Node.js, and Express, and contributing to Rocket.Chat and Accord Project." />
+  <img src="./assets/hero.svg?v=4" width="100%" alt="Junaid Hassan — CS'26 Full-Stack Web Developer and Open Source Contributor. Building scalable web apps with JavaScript, TypeScript, Node.js, and Express, and contributing to Rocket.Chat and Accord Project." />
 </p>
 
 <img src="./assets/about-life.svg?v=2" width="100%" alt="Junaid's focus: full-stack web development, open source and GSoC 2027, data structures and algorithms, and real-world software engineering." />
 
-<img src="./assets/stack.svg?v=3" width="100%" alt="Technology stack including JavaScript, TypeScript, Node.js, Express.js, C++, Java, HTML5, CSS3, Tailwind CSS, Bootstrap, Git and GitHub, and Storybook." />
+<img src="./assets/stack.svg?v=4" width="100%" alt="Technology stack including JavaScript, TypeScript, Node.js, Express.js, C++, Java, HTML5, CSS3, Tailwind CSS, Bootstrap, Git and GitHub, and Storybook." />
 
 <img src="./assets/projects.svg?v=2" width="100%" alt="Three featured works: Rocket.Chat EmbeddedChat PR #1577, Accord Project Template Engine PR #335, and MediConnect Admin." />
 
