@@ -10,41 +10,67 @@
     </linearGradient>
   </defs>
 
+  <style><![CDATA[
+    .card-glow { animation: borderPulse 6s ease-in-out infinite; }
+    .c1 { animation-delay: 0s; }
+    .c2 { animation-delay: 1.5s; }
+    .c3 { animation-delay: 3.0s; }
+    .c4 { animation-delay: 4.5s; }
+    .icon-float { animation: iconBob 3.8s ease-in-out infinite; }
+    .live-dot { animation: dotBlink 2.2s ease-in-out infinite; }
+
+    @keyframes borderPulse { 0%, 100% { stroke: #1E293B; } 50% { stroke: #38BDF8; } }
+    @keyframes iconBob { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
+    @keyframes dotBlink { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+  ]]></style>
+
   <rect x="1" y="1" width="958" height="258" rx="18" fill="url(#cardBg)" stroke="#1E293B" stroke-width="1.5"/>
   <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">01 // FOCUS &amp; ENGINEERING</text>
   <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">BUILDING WITH CLARITY &amp; CONSISTENCY</text>
 
   <g transform="translate(36, 56)">
-    <rect x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2438" stroke="#1D4E73" stroke-width="1"/>
-    <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">&lt;/&gt;</text>
+    <rect class="card-glow c1" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <g class="icon-float">
+      <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2438" stroke="#1D4E73" stroke-width="1"/>
+      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#38BDF8">&lt;/&gt;</text>
+    </g>
+    <circle class="live-dot" cx="416" cy="20" r="3" fill="#38BDF8"/>
     <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Full-Stack Web Development</text>
     <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Building clean backends with Node.js, Express &amp; TS</text>
     <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">while advancing through the complete MERN stack.</text>
   </g>
 
   <g transform="translate(490, 56)">
-    <rect x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2922" stroke="#185C4B" stroke-width="1"/>
-    <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#34D399">PR</text>
+    <rect class="card-glow c2" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <g class="icon-float" style="animation-delay: 0.9s">
+      <rect x="16" y="20" width="40" height="40" rx="9" fill="#0C2922" stroke="#185C4B" stroke-width="1"/>
+      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="14" font-weight="700" fill="#34D399">PR</text>
+    </g>
+    <circle class="live-dot" style="animation-delay: 0.55s" cx="416" cy="20" r="3" fill="#34D399"/>
     <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Open Source &amp; GSoC ’27</text>
     <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Actively diagnosing bugs and shipping verified PRs</text>
     <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">to Rocket.Chat and Accord Project codebases.</text>
   </g>
 
   <g transform="translate(36, 154)">
-    <rect x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <rect x="16" y="20" width="40" height="40" rx="9" fill="#1E1B3A" stroke="#3B3475" stroke-width="1"/>
-    <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#818CF8">O(n)</text>
+    <rect class="card-glow c3" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <g class="icon-float" style="animation-delay: 1.8s">
+      <rect x="16" y="20" width="40" height="40" rx="9" fill="#1E1B3A" stroke="#3B3475" stroke-width="1"/>
+      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13" font-weight="700" fill="#818CF8">O(n)</text>
+    </g>
+    <circle class="live-dot" style="animation-delay: 1.1s" cx="416" cy="20" r="3" fill="#818CF8"/>
     <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Data Structures &amp; Algorithms</text>
     <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Completed full DSA in C++ &amp; Java covering Graphs,</text>
     <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">DP, Trees, Tries, Heaps, and Segment Trees.</text>
   </g>
 
   <g transform="translate(490, 154)">
-    <rect x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
-    <rect x="16" y="20" width="40" height="40" rx="9" fill="#2A1F0D" stroke="#6B4A14" stroke-width="1"/>
-    <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13.5" font-weight="700" fill="#FBBF24">DEV</text>
+    <rect class="card-glow c4" x="0" y="0" width="434" height="84" rx="12" fill="url(#tileBg)" stroke="#1E293B" stroke-width="1"/>
+    <g class="icon-float" style="animation-delay: 2.7s">
+      <rect x="16" y="20" width="40" height="40" rx="9" fill="#2A1F0D" stroke="#6B4A14" stroke-width="1"/>
+      <text x="36" y="45" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="13.5" font-weight="700" fill="#FBBF24">DEV</text>
+    </g>
+    <circle class="live-dot" style="animation-delay: 1.65s" cx="416" cy="20" r="3" fill="#FBBF24"/>
     <text x="70" y="33" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#F8FAFC">Real-World Engineering</text>
     <text x="70" y="52" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">Internship experience shipping MediConnect Admin</text>
     <text x="70" y="69" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.4" fill="#94A3B8">at ClinchEdge Solutions with collaborative Git.</text>

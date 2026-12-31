@@ -12,14 +12,41 @@
       <stop offset="0%" stop-color="#38BDF8"/>
       <stop offset="100%" stop-color="#818CF8"/>
     </linearGradient>
+    <linearGradient id="holoSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0"/>
+      <stop offset="45%" stop-color="#38BDF8" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="idClip">
+      <rect x="0" y="0" width="356" height="168" rx="14"/>
+    </clipPath>
   </defs>
+
+  <style><![CDATA[
+    .holo { animation: holoSweep 4.8s ease-in-out infinite; }
+    .m-bar { animation: meterPulse 3.6s ease-in-out infinite; }
+    .mb2 { animation-delay: 0.9s; }
+    .mb3 { animation-delay: 1.8s; }
+    .mb4 { animation-delay: 2.7s; }
+
+    @keyframes holoSweep {
+      0% { transform: translateX(-200px) skewX(-22deg); }
+      65%, 100% { transform: translateX(460px) skewX(-22deg); }
+    }
+    @keyframes meterPulse { 0%, 100% { opacity: 0.3; } 50% { opacity: 1; } }
+  ]]></style>
 
   <rect x="1" y="1" width="958" height="248" rx="18" fill="url(#bgDash)" stroke="#1E293B" stroke-width="1.5"/>
   <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#FBBF24" letter-spacing="1.6">04 // DEVELOPER ID &amp; SNAPSHOT</text>
   <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">SNAPSHOT · DEC 31, 2026</text>
 
   <g transform="translate(36, 56)">
-    <rect x="0" y="0" width="356" height="168" rx="14" fill="url(#idCardGrad)" stroke="#243452" stroke-width="1.2"/>
+    <g clip-path="url(#idClip)">
+      <rect x="0" y="0" width="356" height="168" rx="14" fill="url(#idCardGrad)"/>
+      <rect class="holo" x="0" y="-10" width="120" height="190" fill="url(#holoSheen)"/>
+    </g>
+    <rect x="0" y="0" width="356" height="168" rx="14" fill="none" stroke="#243452" stroke-width="1.2"/>
     <rect x="20" y="20" width="54" height="54" rx="12" fill="url(#avatarGrad)"/>
     <text x="47" y="54" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0B0F19">JH</text>
     <text x="88" y="42" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Junaid Hassan</text>
@@ -30,7 +57,11 @@
     <text x="108" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">TRACK</text>
     <text x="108" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#E2E8F0">Full-Stack · OSS</text>
     <text x="256" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">STATUS</text>
-    <circle cx="262" cy="128" r="4" fill="#34D399"/>
+    <circle cx="262" cy="128" r="4" fill="#34D399" opacity="0.8">
+      <animate attributeName="r" values="4;11" dur="2.1s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.85;0" dur="2.1s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="262" cy="128" r="3.8" fill="#34D399"/>
     <text x="272" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#34D399">ACTIVE</text>
     <text x="20" y="156" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#64748B">ID // JH-2026-OSS-FULLSTACK</text>
   </g>
@@ -40,6 +71,7 @@
     <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">ACTIVE GSOC ORGS</text>
     <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38BDF8">02</text>
     <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Rocket.Chat · Accord</text>
+    <rect class="m-bar" x="18" y="69" width="212" height="2.5" rx="1.25" fill="#38BDF8"/>
   </g>
 
   <g transform="translate(676, 56)">
@@ -47,6 +79,7 @@
     <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">LISTED TECHNOLOGIES</text>
     <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#818CF8">12</text>
     <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">JS/TS · Node · C++ · Java</text>
+    <rect class="m-bar mb2" x="18" y="69" width="212" height="2.5" rx="1.25" fill="#818CF8"/>
   </g>
 
   <g transform="translate(412, 146)">
@@ -54,6 +87,7 @@
     <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">FEATURED BUILDS &amp; PRS</text>
     <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#34D399">03</text>
     <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">2 OSS PRs · 1 Intern App</text>
+    <rect class="m-bar mb3" x="18" y="69" width="212" height="2.5" rx="1.25" fill="#34D399"/>
   </g>
 
   <g transform="translate(676, 146)">
@@ -61,5 +95,6 @@
     <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">SPRINT FOCUS RATIO</text>
     <text x="18" y="58" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#FBBF24">90/10</text>
     <text x="108" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Dev &amp; OSS / DSA</text>
+    <rect class="m-bar mb4" x="18" y="69" width="212" height="2.5" rx="1.25" fill="#FBBF24"/>
   </g>
 </svg>
