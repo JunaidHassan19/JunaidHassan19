@@ -17,11 +17,12 @@
 
 <img src="./assets/id-dashboard.svg?v=7" width="100%" alt="Junaid's developer ID and engineering snapshot dated December 31, 2026: two active GSoC organizations, twelve listed technologies, three featured works, and 90/10 Dev to DSA sprint focus." />
 
-<img src="./assets/connect.svg?v=9" width="100%" alt="Connect with Junaid Hassan on GitHub or LinkedIn." />
+<img src="./assets/connect.svg?v=10" width="100%" alt="Connect with Junaid Hassan on GitHub or LinkedIn." />
 
 <p align="center">
   <a href="https://github.com/JunaidHassan19">GitHub</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/junaidhassan19/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:your.email@gmail.com">Email</a> &nbsp;·&nbsp;
   <a href="https://github.com/JunaidHassan19?tab=repositories">Repositories</a>
 </p>
 
