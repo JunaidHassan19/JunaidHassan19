@@ -68,6 +68,9 @@
   </defs>
 
   <style><![CDATA[
+    /* typography-v2 */
+    text { text-rendering: geometricPrecision; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+
     .reveal-1 { animation: slideIn 0.7s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: 0.1s; }
     .reveal-2 { animation: slideIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: 0.35s; }
     .reveal-3 { animation: slideIn 0.8s cubic-bezier(0.16, 1, 0.3, 1) both; animation-delay: 0.58s; }
@@ -114,8 +117,8 @@
   </g>
   <rect x="1" y="1" width="958" height="518" rx="18" fill="none" stroke="url(#heroBorder)" stroke-width="1.5"/>
 
-  <text x="42" y="36" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">01  /  DEVELOPER</text>
-  <text x="412" y="36" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">CS’26  ·  GSOC ’27 PREP</text>
+  <text x="42" y="36" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" letter-spacing="1.8">01  /  DEVELOPER</text>
+  <text x="412" y="36" text-anchor="middle" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="400" fill="#64748B" letter-spacing="1.8">CS’26  ·  GSOC ’27 PREP</text>
   <g transform="translate(882, 24)">
     <polygon class="slash-a" points="5,0 11,0 6,13 0,13" fill="#F43F5E"/>
     <polygon class="slash-b" points="14,0 20,0 15,13 9,13" fill="#F43F5E"/>
@@ -130,12 +133,12 @@
       <animate attributeName="opacity" values="0.85;0" dur="2s" repeatCount="indefinite"/>
     </circle>
     <circle cx="16" cy="13" r="3.2" fill="#34D399"/>
-    <text x="29" y="16.5" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="700" fill="#93C5FD" letter-spacing="1.2">OPEN TO COLLABS</text>
+    <text x="29" y="16.5" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="500" fill="#93C5FD" letter-spacing="1.2">OPEN TO COLLABS</text>
   </g>
 
-  <text class="reveal-1" x="42" y="148" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="16" fill="#94A3B8">Hi there, I’m</text>
-  <text class="reveal-2" x="40" y="218" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#F8FAFC" letter-spacing="1">JUNAID</text>
-  <text class="reveal-3" x="40" y="282" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="64" font-weight="900" fill="#3B82F6" letter-spacing="1">HASSAN</text>
+  <text class="reveal-1" x="42" y="148" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#94A3B8">Hi there, I’m</text>
+  <text class="reveal-2" x="40" y="218" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="64" font-weight="700" fill="#F8FAFC" letter-spacing="-1.2">JUNAID</text>
+  <text class="reveal-3" x="40" y="282" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="64" font-weight="700" fill="#3B82F6" letter-spacing="-1.2">HASSAN</text>
 
   <g class="reveal-4">
     <g transform="translate(352, 224)">
@@ -143,21 +146,21 @@
       <polygon class="slash-b" points="14,0 20,0 15,14 9,14" fill="#F43F5E"/>
       <polygon class="slash-c" points="23,0 29,0 24,14 18,14" fill="#F43F5E"/>
     </g>
-    <text x="424" y="266" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC" letter-spacing="0.4">BUILD.</text>
-    <text x="424" y="290" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="800" fill="#F8FAFC" letter-spacing="0.4">BEYOND.</text>
+    <text x="424" y="266" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="20" font-weight="600" fill="#F8FAFC" letter-spacing="0.4">BUILD.</text>
+    <text x="424" y="290" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="20" font-weight="600" fill="#F8FAFC" letter-spacing="0.4">BEYOND.</text>
   </g>
 
   <g>
-    <text class="role-1" x="42" y="340" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#F8FAFC">Full-Stack Developer</text>
-    <text class="role-2" x="42" y="340" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#38BDF8">Open Source Contributor</text>
-    <text class="role-3" x="42" y="340" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#A5B4FC">DSA &amp; Problem Solver</text>
+    <text class="role-1" x="42" y="340" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="20" font-weight="500" fill="#F8FAFC">Full-Stack Developer</text>
+    <text class="role-2" x="42" y="340" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="20" font-weight="500" fill="#38BDF8">Open Source Contributor</text>
+    <text class="role-3" x="42" y="340" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="20" font-weight="500" fill="#A5B4FC">DSA &amp; Problem Solver</text>
   </g>
 
   <rect x="42" y="354" width="165" height="2.8" rx="1.4" fill="#17233A"/>
   <rect class="role-bar" x="42" y="354" width="165" height="2.8" rx="1.4" fill="url(#barBlue)"/>
 
-  <text x="42" y="388" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12.5" fill="#94A3B8">Building practical web apps with JS, TypeScript, Node &amp; Express,</text>
-  <text x="42" y="408" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12.5" fill="#94A3B8">and shipping open-source PRs to Rocket.Chat &amp; Accord Project.</text>
+  <text x="42" y="388" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94A3B8">Building practical web apps with JS, TypeScript, Node &amp; Express,</text>
+  <text x="42" y="408" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#94A3B8">and shipping open-source PRs to Rocket.Chat &amp; Accord Project.</text>
 
   <g>
     <g clip-path="url(#rightCardClip)">
@@ -171,7 +174,7 @@
     <circle cx="594" cy="98" r="3.5" fill="#F43F5E" opacity="0.85"/>
     <circle cx="608" cy="98" r="3.5" fill="#FBBF24" opacity="0.85"/>
     <circle cx="622" cy="98" r="3.5" fill="#34D399" opacity="0.85"/>
-    <text x="902" y="102" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" fill="#64748B">LIVE // NODE · TS · OSS</text>
+    <text x="902" y="102" text-anchor="end" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#64748B">LIVE // NODE · TS · OSS</text>
 
     <!-- Orbital HUD Rings around Your Portrait -->
     <circle cx="747" cy="236" r="112" fill="none" stroke="#1E3A8A" stroke-width="1" stroke-dasharray="4 6" opacity="0.6"/>
@@ -189,19 +192,19 @@
       <circle cx="747" cy="236" r="94" fill="none" stroke="url(#photoRingGrad)" stroke-width="2.2"/>
     </g>
 
-    <text x="594" y="376" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">&gt; status: <tspan fill="#34D399">shipping PRs</tspan> · Rocket.Chat &amp; Accord</text>
+    <text x="594" y="376" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">&gt; status: <tspan fill="#34D399">shipping PRs</tspan> · Rocket.Chat &amp; Accord</text>
     <rect class="cursor-blink" x="888" y="366" width="6.5" height="12" rx="1" fill="#38BDF8"/>
 
     <g transform="translate(690, 400)">
       <rect x="0" y="0" width="214" height="54" rx="10" fill="#070D1A" fill-opacity="0.92" stroke="#1E293B" stroke-width="1.1"/>
       <rect x="0" y="10" width="3" height="34" rx="1.5" fill="#F43F5E"/>
-      <text x="16" y="25" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13" font-weight="800" fill="#F8FAFC" letter-spacing="0.4">DEVELOPER / BUILDER</text>
-      <text x="16" y="42" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">@JunaidHassan19</text>
+      <text x="16" y="25" font-family="Inter, Segoe UI Variable Display, -apple-system, BlinkMacSystemFont, SF Pro Display, Helvetica Neue, system-ui, sans-serif" font-size="13" font-weight="600" fill="#F8FAFC" letter-spacing="0.4">DEVELOPER / BUILDER</text>
+      <text x="16" y="42" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">@JunaidHassan19</text>
     </g>
   </g>
 
   <line x1="28" y1="482" x2="932" y2="482" stroke="#162238" stroke-width="1"/>
-  <g transform="translate(42, 504)" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">
+  <g transform="translate(42, 504)" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" fill="#64748B">
     <circle cx="4" cy="-3.5" r="3" fill="#38BDF8"/>
     <text x="15" y="0">CS’26</text>
     <circle cx="88" cy="-3.5" r="3" fill="#F43F5E"/>
@@ -211,5 +214,5 @@
     <circle cx="472" cy="-3.5" r="3" fill="#A5B4FC"/>
     <text x="483" y="0">12 core techs</text>
   </g>
-  <text x="922" y="504" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.2"><tspan fill="#3B82F6">01 /</tspan> BUILDING WITH INTENT</text>
+  <text x="922" y="504" text-anchor="end" font-family="JetBrains Mono, Cascadia Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="400" fill="#64748B" letter-spacing="1.2"><tspan fill="#3B82F6">01 /</tspan> BUILDING WITH INTENT</text>
 </svg>
