@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Junaid's developer ID and engineering dashboard. Snapshot dated December 31, 2026: two active GSoC open-source organizations, twelve listed technologies, three featured works, and 90/10 Dev to DSA sprint focus.">
+  <defs>
+    <linearGradient id="bgDash" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="idCardGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#16213A"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="avatarGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="248" rx="18" fill="url(#bgDash)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#FBBF24" letter-spacing="1.6">04 // DEVELOPER ID &amp; SNAPSHOT</text>
+  <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">SNAPSHOT · DEC 31, 2026</text>
+
+  <g transform="translate(36, 56)">
+    <rect x="0" y="0" width="356" height="168" rx="14" fill="url(#idCardGrad)" stroke="#243452" stroke-width="1.2"/>
+    <rect x="20" y="20" width="54" height="54" rx="12" fill="url(#avatarGrad)"/>
+    <text x="47" y="54" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0B0F19">JH</text>
+    <text x="88" y="42" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="18" font-weight="800" fill="#F8FAFC">Junaid Hassan</text>
+    <text x="88" y="62" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" fill="#38BDF8">@JunaidHassan19</text>
+    <line x1="20" y1="90" x2="336" y2="90" stroke="#1E293B" stroke-width="1"/>
+    <text x="20" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">COHORT</text>
+    <text x="20" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#E2E8F0">CS’26</text>
+    <text x="108" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">TRACK</text>
+    <text x="108" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#E2E8F0">Full-Stack · OSS</text>
+    <text x="256" y="114" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">STATUS</text>
+    <circle cx="262" cy="128" r="4" fill="#34D399"/>
+    <text x="272" y="132" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="12" font-weight="700" fill="#34D399">ACTIVE</text>
+    <text x="20" y="156" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" fill="#64748B">ID // JH-2026-OSS-FULLSTACK</text>
+  </g>
+
+  <g transform="translate(412, 56)">
+    <rect x="0" y="0" width="248" height="78" rx="12" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">ACTIVE GSOC ORGS</text>
+    <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#38BDF8">02</text>
+    <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Rocket.Chat · Accord</text>
+  </g>
+
+  <g transform="translate(676, 56)">
+    <rect x="0" y="0" width="248" height="78" rx="12" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">LISTED TECHNOLOGIES</text>
+    <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#818CF8">12</text>
+    <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">JS/TS · Node · C++ · Java</text>
+  </g>
+
+  <g transform="translate(412, 146)">
+    <rect x="0" y="0" width="248" height="78" rx="12" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">FEATURED BUILDS &amp; PRS</text>
+    <text x="18" y="59" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="26" font-weight="800" fill="#34D399">03</text>
+    <text x="64" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">2 OSS PRs · 1 Intern App</text>
+  </g>
+
+  <g transform="translate(676, 146)">
+    <rect x="0" y="0" width="248" height="78" rx="12" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <text x="18" y="27" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">SPRINT FOCUS RATIO</text>
+    <text x="18" y="58" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="23" font-weight="800" fill="#FBBF24">90/10</text>
+    <text x="108" y="55" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" fill="#94A3B8">Dev &amp; OSS / DSA</text>
+  </g>
+</svg>

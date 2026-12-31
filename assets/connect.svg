@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 170" width="960" height="170" role="img" aria-label="Connect with Junaid Hassan on GitHub, LinkedIn, or collaborate on open source and engineering roles.">
+  <defs>
+    <linearGradient id="bgConn" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#111A2E"/>
+    </linearGradient>
+    <linearGradient id="connAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38BDF8"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="958" height="168" rx="18" fill="url(#bgConn)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#38BDF8" letter-spacing="1.6">05 // LET'S CONNECT &amp; COLLABORATE</text>
+  <text x="36" y="76" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="21" font-weight="800" fill="#F8FAFC">Open for GSoC ’27 collaborations, open-source reviews &amp; SWE roles.</text>
+  <text x="36" y="102" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" fill="#94A3B8">Reach out via GitHub or LinkedIn below — always up for building clean, impactful software.</text>
+
+  <g transform="translate(36, 120)">
+    <rect x="0" y="0" width="196" height="30" rx="8" fill="#131C31" stroke="#24324B" stroke-width="1"/>
+    <circle cx="16" cy="15" r="4" fill="#F8FAFC"/>
+    <text x="28" y="19" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#E2E8F0">github/JunaidHassan19</text>
+    <rect x="210" y="0" width="232" height="30" rx="8" fill="#131C31" stroke="#24324B" stroke-width="1"/>
+    <circle cx="226" cy="15" r="4" fill="#38BDF8"/>
+    <text x="238" y="19" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#E2E8F0">linkedin/in/junaidhassan19</text>
+    <rect x="456" y="0" width="230" height="30" rx="8" fill="#131C31" stroke="#24324B" stroke-width="1"/>
+    <circle cx="472" cy="15" r="4" fill="#34D399"/>
+    <text x="484" y="19" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#E2E8F0">Rocket.Chat · Accord Project</text>
+  </g>
+
+  <rect x="28" y="166.5" width="904" height="2.5" rx="1.25" fill="url(#connAccent)" opacity="0.8"/>
+</svg>

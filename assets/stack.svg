@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Technology stack including JavaScript, TypeScript, Node.js, Express.js, C++, Java, HTML5, CSS3, Tailwind CSS, Bootstrap, Git and GitHub, and Storybook.">
+  <defs>
+    <linearGradient id="bgStack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0F19"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="958" height="248" rx="18" fill="url(#bgStack)" stroke="#1E293B" stroke-width="1.5"/>
+  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.6">02 // TECHNICAL ARSENAL</text>
+  <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">12 CORE TECHNOLOGIES · NEXT UP: MONGODB &amp; REACT</text>
+  <g transform="translate(36.0, 58.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FACC15"/>
+    <circle cx="22" cy="26" r="5" fill="#FACC15" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">JavaScript</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Core Web</text>
+  </g>
+  <g transform="translate(261.3, 58.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#38BDF8"/>
+    <circle cx="22" cy="26" r="5" fill="#38BDF8" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">TypeScript</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Typed JS</text>
+  </g>
+  <g transform="translate(486.6, 58.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#4ADE80"/>
+    <circle cx="22" cy="26" r="5" fill="#4ADE80" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Node.js</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Runtime</text>
+  </g>
+  <g transform="translate(711.9, 58.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#CBD5E1"/>
+    <circle cx="22" cy="26" r="5" fill="#CBD5E1" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Express.js</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Backend API</text>
+  </g>
+  <g transform="translate(36.0, 122.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#60A5FA"/>
+    <circle cx="22" cy="26" r="5" fill="#60A5FA" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">C++</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">DSA &amp; Systems</text>
+  </g>
+  <g transform="translate(261.3, 122.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FB923C"/>
+    <circle cx="22" cy="26" r="5" fill="#FB923C" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Java</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">OOP &amp; DSA</text>
+  </g>
+  <g transform="translate(486.6, 122.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#F97316"/>
+    <circle cx="22" cy="26" r="5" fill="#F97316" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">HTML5</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Semantic Web</text>
+  </g>
+  <g transform="translate(711.9, 122.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#38BDF8"/>
+    <circle cx="22" cy="26" r="5" fill="#38BDF8" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">CSS3</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Responsive UI</text>
+  </g>
+  <g transform="translate(36.0, 186.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#2DD4BF"/>
+    <circle cx="22" cy="26" r="5" fill="#2DD4BF" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Tailwind CSS</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Utility CSS</text>
+  </g>
+  <g transform="translate(261.3, 186.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#A78BFA"/>
+    <circle cx="22" cy="26" r="5" fill="#A78BFA" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Bootstrap</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">UI Kit</text>
+  </g>
+  <g transform="translate(486.6, 186.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#F472B6"/>
+    <circle cx="22" cy="26" r="5" fill="#F472B6" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Git &amp; GitHub</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">OSS Workflow</text>
+  </g>
+  <g transform="translate(711.9, 186.0)">
+    <rect x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
+    <rect x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FB7185"/>
+    <circle cx="22" cy="26" r="5" fill="#FB7185" opacity="0.9"/>
+    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Storybook</text>
+    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">UI Dev &amp; Docs</text>
+  </g>
+</svg>
