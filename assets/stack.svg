@@ -1,133 +1,237 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 250" width="960" height="250" role="img" aria-label="Technology stack including JavaScript, TypeScript, Node.js, Express.js, C++, Java, HTML5, CSS3, Tailwind CSS, Bootstrap, Git and GitHub, and Storybook.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" width="960" height="560" role="img" aria-label="Junaid Hassan's engine room and technology stack: JavaScript, TypeScript, C++, Node.js, Tailwind CSS, HTML/CSS, Express.js, Java, and Git &amp; GitHub orbiting around JH.">
   <defs>
-    <linearGradient id="bgStack" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0B0F19"/>
-      <stop offset="100%" stop-color="#0F172A"/>
+    <linearGradient id="bgEngine" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#060A13"/>
+      <stop offset="55%" stop-color="#080F1E"/>
+      <stop offset="100%" stop-color="#070B14"/>
     </linearGradient>
-    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#818CF8" stop-opacity="0"/>
-      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.12"/>
-      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.28"/>
+      <stop offset="38%" stop-color="#1D4ED8" stop-opacity="0.11"/>
+      <stop offset="72%" stop-color="#1D4ED8" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#060A13" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="redGlow" cx="88%" cy="10%" r="48%">
+      <stop offset="0%" stop-color="#F43F5E" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#F43F5E" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#F43F5E" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="borderGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#4C1D3D"/>
     </linearGradient>
-    <clipPath id="stackClip">
-      <rect x="1" y="1" width="958" height="248" rx="18"/>
+    <pattern id="dotMatrix" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.85" fill="#1E293B" opacity="0.65"/>
+    </pattern>
+    <linearGradient id="cubeTopGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6" stop-opacity="0.82"/>
+      <stop offset="100%" stop-color="#1D4ED8" stop-opacity="0.6"/>
+    </linearGradient>
+    <linearGradient id="cubeLeftGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1E40AF" stop-opacity="0.78"/>
+      <stop offset="100%" stop-color="#0F2557" stop-opacity="0.88"/>
+    </linearGradient>
+    <linearGradient id="cubeRightGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.68"/>
+      <stop offset="100%" stop-color="#172E6E" stop-opacity="0.84"/>
+    </linearGradient>
+    <clipPath id="engClip">
+      <rect x="1" y="1" width="958" height="558" rx="18"/>
     </clipPath>
   </defs>
 
   <style><![CDATA[
-    .dot-halo { animation: haloWave 3.2s ease-in-out infinite; }
-    .bar-glow { animation: barWave 3.2s ease-in-out infinite; }
-    .tile-box { animation: tileWave 3.2s ease-in-out infinite; }
-    .sheen { animation: sheenMove 5.8s linear infinite; }
+    .ring-spin { transform-origin: 240px 340px; animation: spinCW 18s linear infinite; }
+    .ring-spin-rev { transform-origin: 240px 340px; animation: spinCCW 26s linear infinite; }
+    .cube-pulse { animation: cubeFloat 4.2s ease-in-out infinite; }
+    .core-halo { animation: haloBreath 4.5s ease-in-out infinite; }
+    .r-card { animation: cardWave 4.5s ease-in-out infinite; }
+    .r-bar { animation: barBright 4.5s ease-in-out infinite; }
+    .slash-1 { animation: slashGlow 2.4s ease-in-out infinite 0s; }
+    .slash-2 { animation: slashGlow 2.4s ease-in-out infinite 0.35s; }
+    .slash-3 { animation: slashGlow 2.4s ease-in-out infinite 0.7s; }
 
-    @keyframes haloWave { 0%, 100% { opacity: 0.1; } 50% { opacity: 0.6; } }
-    @keyframes barWave { 0%, 100% { opacity: 0.55; } 50% { opacity: 1; } }
-    @keyframes tileWave { 0%, 100% { stroke: #1E293B; } 50% { stroke: #38BDF8; } }
-    @keyframes sheenMove { 0% { transform: translateX(-260px); } 100% { transform: translateX(1040px); } }
+    @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+    @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+    @keyframes cubeFloat { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-4px); } }
+    @keyframes haloBreath { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+    @keyframes cardWave { 0%, 100% { stroke: #1C2B47; } 50% { stroke: #38BDF8; } }
+    @keyframes barBright { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
+    @keyframes slashGlow { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
   ]]></style>
 
-  <g clip-path="url(#stackClip)">
-    <rect x="1" y="1" width="958" height="248" rx="18" fill="url(#bgStack)"/>
-    <rect class="sheen" x="0" y="0" width="220" height="250" fill="url(#sheenGrad)"/>
+  <g clip-path="url(#engClip)">
+    <rect x="1" y="1" width="958" height="558" rx="18" fill="url(#bgEngine)"/>
+    <rect x="1" y="1" width="958" height="558" rx="18" fill="url(#dotMatrix)"/>
+    <rect x="1" y="1" width="958" height="558" rx="18" fill="url(#redGlow)"/>
+    <circle class="core-halo" cx="240" cy="340" r="250" fill="url(#coreGlow)"/>
   </g>
-  <rect x="1" y="1" width="958" height="248" rx="18" fill="none" stroke="#1E293B" stroke-width="1.5"/>
+  <rect x="1" y="1" width="958" height="558" rx="18" fill="none" stroke="url(#borderGrad)" stroke-width="1.5"/>
 
-  <text x="36" y="38" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11.5" font-weight="700" fill="#818CF8" letter-spacing="1.6">02 // TECHNICAL ARSENAL</text>
-  <text x="924" y="38" text-anchor="end" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" fill="#64748B">12 CORE TECHNOLOGIES · NEXT UP: MONGODB &amp; REACT</text>
-  <g transform="translate(36.0, 58.0)">
-    <rect class="tile-box" style="animation-delay: 0.00s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 0.00s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FACC15"/>
-    <circle class="dot-halo" style="animation-delay: 0.00s" cx="22" cy="26" r="8.5" fill="#FACC15" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#FACC15"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">JavaScript</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Core Web</text>
+  <text x="38" y="42" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.8">02 / MY ENGINE ROOM</text>
+  <text x="38" y="92" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="38" font-weight="800" fill="#F8FAFC" letter-spacing="-0.6">TOOLS CHANGE. CURIOSITY DOESN’T.</text>
+  <text x="38" y="120" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.6">LANGUAGES  /  FRAMEWORKS  /  OPEN SOURCE</text>
+
+  <g transform="translate(866, 68)">
+    <polygon class="slash-1" points="6,0 14,0 8,16 0,16" fill="#F43F5E"/>
+    <polygon class="slash-2" points="18,0 26,0 20,16 12,16" fill="#F43F5E"/>
+    <polygon class="slash-3" points="30,0 38,0 32,16 24,16" fill="#F43F5E"/>
   </g>
-  <g transform="translate(261.3, 58.0)">
-    <rect class="tile-box" style="animation-delay: 0.22s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 0.22s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#38BDF8"/>
-    <circle class="dot-halo" style="animation-delay: 0.22s" cx="22" cy="26" r="8.5" fill="#38BDF8" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#38BDF8"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">TypeScript</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Typed JS</text>
+
+  <line x1="464" y1="158" x2="464" y2="526" stroke="#1E293B" stroke-width="1.2"/>
+
+  <g>
+    <path d="M 89.00,413.65 A 168,90 -26 1,1 391.00,266.35 A 168,90 -26 1,1 89.00,413.65" fill="none" stroke="#1D4ED8" stroke-width="1.15" opacity="0.52"/>
+    <path d="M 92.44,247.79 A 174,86 32 1,1 387.56,432.21 A 174,86 32 1,1 92.44,247.79" fill="none" stroke="#E11D48" stroke-width="1.15" opacity="0.46"/>
+    <path d="M 117.74,309.52 A 126,150 14 1,1 362.26,370.48 A 126,150 14 1,1 117.74,309.52" fill="none" stroke="#2563EB" stroke-width="1.05" opacity="0.42"/>
+
+    <circle cx="240" cy="340" r="74" fill="none" stroke="#1E3A8A" stroke-width="1.2" opacity="0.65"/>
+    <circle class="ring-spin" cx="240" cy="340" r="74" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-dasharray="36 120 18 290" stroke-linecap="round" opacity="0.85"/>
+    <circle cx="240" cy="340" r="62" fill="none" stroke="#1D4ED8" stroke-width="1" opacity="0.55"/>
+    <circle class="ring-spin-rev" cx="240" cy="340" r="88" fill="none" stroke="#F43F5E" stroke-width="1.1" stroke-dasharray="14 90 22 420" stroke-linecap="round" opacity="0.55"/>
+
+    <g class="cube-pulse">
+      <polygon points="240.0,296.0 278.1,318.0 240.0,340.0 201.9,318.0" fill="url(#cubeTopGrad)"/>
+      <polygon points="201.9,318.0 240.0,340.0 240.0,384.0 201.9,362.0" fill="url(#cubeLeftGrad)"/>
+      <polygon points="240.0,340.0 278.1,318.0 278.1,362.0 240.0,384.0" fill="url(#cubeRightGrad)"/>
+      <polygon points="240.0,296.0 278.1,318.0 278.1,362.0 240.0,384.0 201.9,362.0 201.9,318.0" fill="none" stroke="#60A5FA" stroke-width="1.5"/>
+      <line x1="201.9" y1="318.0" x2="240" y2="340" stroke="#93C5FD" stroke-width="1.1" opacity="0.7"/>
+      <line x1="278.1" y1="318.0" x2="240" y2="340" stroke="#93C5FD" stroke-width="1.1" opacity="0.7"/>
+      <line x1="240" y1="340" x2="240.0" y2="384.0" stroke="#93C5FD" stroke-width="1.1" opacity="0.7"/>
+      <text x="240" y="350" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="27" font-weight="800" fill="#FFFFFF" letter-spacing="1">JH</text>
+    </g>
+
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#38BDF8" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#38BDF8" stroke-width="0.6" opacity="0.25"/>
+      <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#38BDF8"/>
+      <text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#060A13">TS</text>
+      <animateMotion dur="18s" begin="0.0s" repeatCount="indefinite" path="M 89.00,413.65 A 168,90 -26 1,1 391.00,266.35 A 168,90 -26 1,1 89.00,413.65"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#FACC15" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#FACC15" stroke-width="0.6" opacity="0.25"/>
+      <rect x="-11" y="-11" width="22" height="22" rx="4" fill="#FACC15"/>
+      <text x="0" y="4.5" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#060A13">JS</text>
+      <animateMotion dur="18s" begin="-6.0s" repeatCount="indefinite" path="M 89.00,413.65 A 168,90 -26 1,1 391.00,266.35 A 168,90 -26 1,1 89.00,413.65"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#60A5FA" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#60A5FA" stroke-width="0.6" opacity="0.25"/>
+      <text x="0" y="4" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="800" fill="#60A5FA">C++</text>
+      <animateMotion dur="18s" begin="-12.0s" repeatCount="indefinite" path="M 89.00,413.65 A 168,90 -26 1,1 391.00,266.35 A 168,90 -26 1,1 89.00,413.65"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#F43F5E" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#F43F5E" stroke-width="0.6" opacity="0.25"/>
+      <text x="0" y="4" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="800" fill="#FB7185">ex</text>
+      <animateMotion dur="22s" begin="-2.0s" repeatCount="indefinite" path="M 92.44,247.79 A 174,86 32 1,1 387.56,432.21 A 174,86 32 1,1 92.44,247.79"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#F43F5E" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#F43F5E" stroke-width="0.6" opacity="0.25"/>
+      <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5" fill="none" stroke="#4ADE80" stroke-width="1.8"/>
+      <text x="0" y="3.8" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="800" fill="#4ADE80">JS</text>
+      <animateMotion dur="22s" begin="-9.3s" repeatCount="indefinite" path="M 92.44,247.79 A 174,86 32 1,1 387.56,432.21 A 174,86 32 1,1 92.44,247.79"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#F43F5E" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#F43F5E" stroke-width="0.6" opacity="0.25"/>
+      <circle cx="-5" cy="-6" r="2.6" fill="none" stroke="#FDA4AF" stroke-width="1.8"/>
+      <circle cx="-5" cy="6" r="2.6" fill="none" stroke="#FDA4AF" stroke-width="1.8"/>
+      <circle cx="6" cy="-2" r="2.6" fill="none" stroke="#FDA4AF" stroke-width="1.8"/>
+      <path d="M-5,-3.4 L-5,3.4 M-5,3.4 C-5,0 6,3 6,0.6" fill="none" stroke="#FDA4AF" stroke-width="1.8"/>
+      <animateMotion dur="22s" begin="-16.6s" repeatCount="indefinite" path="M 92.44,247.79 A 174,86 32 1,1 387.56,432.21 A 174,86 32 1,1 92.44,247.79"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#38BDF8" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#38BDF8" stroke-width="0.6" opacity="0.25"/>
+      <path d="M-10,-1 C-8,-6 -4,-6 -1,-2 C2,2 6,2 10,-3 M-10,5 C-8,0 -4,0 -1,4 C2,8 6,8 10,3" fill="none" stroke="#2DD4BF" stroke-width="2.2" stroke-linecap="round"/>
+      <animateMotion dur="26s" begin="-3.5s" repeatCount="indefinite" path="M 117.74,309.52 A 126,150 14 1,1 362.26,370.48 A 126,150 14 1,1 117.74,309.52"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#60A5FA" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#60A5FA" stroke-width="0.6" opacity="0.25"/>
+      <text x="0" y="4" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="9.5" font-weight="800" fill="#FB923C">Java</text>
+      <animateMotion dur="26s" begin="-12.2s" repeatCount="indefinite" path="M 117.74,309.52 A 126,150 14 1,1 362.26,370.48 A 126,150 14 1,1 117.74,309.52"/>
+    </g>
+    <g>
+      <circle cx="0" cy="0" r="22" fill="#0A1222" stroke="#818CF8" stroke-width="1.35" opacity="0.96"/>
+      <circle cx="0" cy="0" r="18" fill="none" stroke="#818CF8" stroke-width="0.6" opacity="0.25"/>
+      <text x="0" y="4" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="11" font-weight="800" fill="#FB7185">SB</text>
+      <animateMotion dur="26s" begin="-20.8s" repeatCount="indefinite" path="M 117.74,309.52 A 126,150 14 1,1 362.26,370.48 A 126,150 14 1,1 117.74,309.52"/>
+    </g>
   </g>
-  <g transform="translate(486.6, 58.0)">
-    <rect class="tile-box" style="animation-delay: 0.44s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 0.44s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#4ADE80"/>
-    <circle class="dot-halo" style="animation-delay: 0.44s" cx="22" cy="26" r="8.5" fill="#4ADE80" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#4ADE80"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Node.js</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Runtime</text>
+
+  <text x="496" y="174" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.4">01 / LANGUAGES</text>
+  <g transform="translate(496, 188)">
+    <rect class="r-card" style="animation-delay: 0.00s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="18" height="18" rx="3.5" fill="#FACC15"/>
+    <text x="25" y="26.5" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#070C17">JS</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">JavaScript</text>
+    <rect class="r-bar" style="animation-delay: 0.00s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#FACC15"/>
   </g>
-  <g transform="translate(711.9, 58.0)">
-    <rect class="tile-box" style="animation-delay: 0.66s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 0.66s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#CBD5E1"/>
-    <circle class="dot-halo" style="animation-delay: 0.66s" cx="22" cy="26" r="8.5" fill="#CBD5E1" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#CBD5E1"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Express.js</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Backend API</text>
+  <g transform="translate(640, 188)">
+    <rect class="r-card" style="animation-delay: 0.35s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="18" height="18" rx="3.5" fill="#38BDF8"/>
+    <text x="25" y="26.5" text-anchor="middle" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="800" fill="#070C17">TS</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">TypeScript</text>
+    <rect class="r-bar" style="animation-delay: 0.35s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#38BDF8"/>
   </g>
-  <g transform="translate(36.0, 122.0)">
-    <rect class="tile-box" style="animation-delay: 0.88s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 0.88s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#60A5FA"/>
-    <circle class="dot-halo" style="animation-delay: 0.88s" cx="22" cy="26" r="8.5" fill="#60A5FA" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#60A5FA"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">C++</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">DSA &amp; Systems</text>
+  <g transform="translate(784, 188)">
+    <rect class="r-card" style="animation-delay: 0.70s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="24" height="18" rx="4" fill="#132038" stroke="#60A5FA" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="28" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#60A5FA">C++</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">C++</text>
+    <rect class="r-bar" style="animation-delay: 0.70s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#60A5FA"/>
   </g>
-  <g transform="translate(261.3, 122.0)">
-    <rect class="tile-box" style="animation-delay: 1.10s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 1.10s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FB923C"/>
-    <circle class="dot-halo" style="animation-delay: 1.10s" cx="22" cy="26" r="8.5" fill="#FB923C" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#FB923C"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Java</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">OOP &amp; DSA</text>
+  <text x="496" y="286" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.4">02 / FRONTEND &amp; RUNTIME</text>
+  <g transform="translate(496, 300)">
+    <rect class="r-card" style="animation-delay: 1.05s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <polygon points="25,13 33.5,18 33.5,28 25,33 16.5,28 16.5,18" fill="none" stroke="#4ADE80" stroke-width="1.6"/>
+    <text x="25" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="7.5" font-weight="800" fill="#4ADE80">JS</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Node.js</text>
+    <rect class="r-bar" style="animation-delay: 1.05s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#4ADE80"/>
   </g>
-  <g transform="translate(486.6, 122.0)">
-    <rect class="tile-box" style="animation-delay: 1.32s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 1.32s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#F97316"/>
-    <circle class="dot-halo" style="animation-delay: 1.32s" cx="22" cy="26" r="8.5" fill="#F97316" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#F97316"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">HTML5</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Semantic Web</text>
+  <g transform="translate(640, 300)">
+    <rect class="r-card" style="animation-delay: 1.40s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <path d="M16,22 C18,18 21,18 24,21 C27,24 30,24 34,20 M16,27 C18,23 21,23 24,26 C27,29 30,29 34,25" fill="none" stroke="#38BDF8" stroke-width="1.9" stroke-linecap="round"/>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Tailwind CSS</text>
+    <rect class="r-bar" style="animation-delay: 1.40s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#38BDF8"/>
   </g>
-  <g transform="translate(711.9, 122.0)">
-    <rect class="tile-box" style="animation-delay: 1.54s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 1.54s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#38BDF8"/>
-    <circle class="dot-halo" style="animation-delay: 1.54s" cx="22" cy="26" r="8.5" fill="#38BDF8" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#38BDF8"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">CSS3</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Responsive UI</text>
+  <g transform="translate(784, 300)">
+    <rect class="r-card" style="animation-delay: 1.75s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="24" height="18" rx="4" fill="#132038" stroke="#F97316" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="28" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#F97316">&lt;/&gt;</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">HTML / CSS</text>
+    <rect class="r-bar" style="animation-delay: 1.75s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#F97316"/>
   </g>
-  <g transform="translate(36.0, 186.0)">
-    <rect class="tile-box" style="animation-delay: 1.76s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 1.76s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#2DD4BF"/>
-    <circle class="dot-halo" style="animation-delay: 1.76s" cx="22" cy="26" r="8.5" fill="#2DD4BF" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#2DD4BF"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Tailwind CSS</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">Utility CSS</text>
+  <text x="496" y="398" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" font-weight="600" fill="#64748B" letter-spacing="1.4">03 / BACKEND, DSA &amp; TOOLS</text>
+  <g transform="translate(496, 412)">
+    <rect class="r-card" style="animation-delay: 2.10s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="24" height="18" rx="4" fill="#132038" stroke="#38BDF8" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="28" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#38BDF8">ex</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Express.js</text>
+    <rect class="r-bar" style="animation-delay: 2.10s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#38BDF8"/>
   </g>
-  <g transform="translate(261.3, 186.0)">
-    <rect class="tile-box" style="animation-delay: 1.98s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 1.98s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#A78BFA"/>
-    <circle class="dot-halo" style="animation-delay: 1.98s" cx="22" cy="26" r="8.5" fill="#A78BFA" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#A78BFA"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Bootstrap</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">UI Kit</text>
+  <g transform="translate(640, 412)">
+    <rect class="r-card" style="animation-delay: 2.45s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <rect x="16" y="14" width="24" height="18" rx="4" fill="#132038" stroke="#FB923C" stroke-width="1" stroke-opacity="0.5"/>
+    <text x="28" y="26" text-anchor="middle" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="8.5" font-weight="700" fill="#FB923C">JV</text>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#F8FAFC">Java</text>
+    <rect class="r-bar" style="animation-delay: 2.45s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#FB923C"/>
   </g>
-  <g transform="translate(486.6, 186.0)">
-    <rect class="tile-box" style="animation-delay: 2.20s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 2.20s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#F472B6"/>
-    <circle class="dot-halo" style="animation-delay: 2.20s" cx="22" cy="26" r="8.5" fill="#F472B6" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#F472B6"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Git &amp; GitHub</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">OSS Workflow</text>
+  <g transform="translate(784, 412)">
+    <rect class="r-card" style="animation-delay: 2.80s" x="0" y="0" width="132" height="68" rx="10" fill="#0D1628" stroke="#1C2B47" stroke-width="1.1"/>
+    <circle cx="21" cy="18" r="2.2" fill="none" stroke="#F43F5E" stroke-width="1.6"/>
+    <circle cx="21" cy="28" r="2.2" fill="none" stroke="#F43F5E" stroke-width="1.6"/>
+    <circle cx="29" cy="21" r="2.2" fill="none" stroke="#F43F5E" stroke-width="1.6"/>
+    <path d="M21,20.2 L21,25.8 M21,25.8 C21,23 29,25 29,23.2" fill="none" stroke="#F43F5E" stroke-width="1.6"/>
+    <text x="16" y="53" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#F8FAFC">Git &amp; GitHub</text>
+    <rect class="r-bar" style="animation-delay: 2.80s" x="14" y="65" width="38" height="2.2" rx="1.1" fill="#F43F5E"/>
   </g>
-  <g transform="translate(711.9, 186.0)">
-    <rect class="tile-box" style="animation-delay: 2.42s" x="0" y="0" width="212" height="52" rx="11" fill="#131B2E" stroke="#1E293B" stroke-width="1"/>
-    <rect class="bar-glow" style="animation-delay: 2.42s" x="0" y="10" width="3.5" height="32" rx="1.75" fill="#FB7185"/>
-    <circle class="dot-halo" style="animation-delay: 2.42s" cx="22" cy="26" r="8.5" fill="#FB7185" opacity="0.22"/>
-    <circle cx="22" cy="26" r="4.8" fill="#FB7185"/>
-    <text x="38" y="23" font-family="Segoe UI, Ubuntu, DejaVu Sans, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#F8FAFC">Storybook</text>
-    <text x="38" y="40" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10.5" fill="#64748B">UI Dev &amp; Docs</text>
-  </g>
+
+  <text x="58" y="524" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.8">BUILD TO LEARN. SHIP TO HELP.</text>
+  <text x="496" y="524" font-family="SFMono-Regular, Consolas, DejaVu Sans Mono, Liberation Mono, monospace" font-size="10" font-weight="600" fill="#64748B" letter-spacing="1.6">STORYBOOK  /  BOOTSTRAP  /  MERN NEXT</text>
 </svg>
